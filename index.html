@@ -1,6 +1,6 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#030703"><link rel="manifest" href="manifest.webmanifest"><title>Trivia Trainer · 2.6</title><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#030703"><link rel="manifest" href="manifest.webmanifest"><title>Trivia Trainer · 2.8</title><style>
 :root{color-scheme:dark;--bg:#030703;--card:#081408;--edge:#28512b;--accent:#aaffaa;--text:#eeffee;--muted:#85ab85;--err:#ff9696}*{box-sizing:border-box}body{background:var(--bg);color:var(--accent);margin:0;font:15px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}main{max-width:900px;margin:auto;padding:19px 15px 60px}h1{font-size:25px;color:var(--text);margin:0}h2{font-size:20px;color:var(--text);margin:14px 0}h3{font-size:14px;color:var(--muted);margin:20px 0 7px}p{margin:9px 0}button,input,select,textarea{font:inherit;color:var(--accent);background:#061006;border:1px solid var(--edge);border-radius:6px;padding:12px}button{cursor:pointer;min-height:45px;text-align:left}button:hover{border-color:var(--accent)}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}button.primary{border-color:var(--accent);font-weight:bold}button:disabled{opacity:.4;cursor:not-allowed}input,select,textarea{width:100%;min-width:0;color:var(--text)}textarea{min-height:80px}label{display:block;margin:10px 0 5px;color:var(--muted)}.muted{color:var(--muted)}.small{font-size:12px}.status{padding:10px 0;color:var(--muted)}.line{border-top:1px solid var(--edge);margin:15px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>*{min-width:0}.kpis{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.kpi{border:1px solid var(--edge);padding:10px;flex:1;min-width:130px}.kpi strong{display:block;font-size:21px;color:var(--text)}.panel{background:var(--card);border:1px solid var(--edge);padding:14px;border-radius:8px;margin:12px 0;overflow-wrap:anywhere}.question{font-size:22px;color:var(--text);line-height:1.5;margin:20px 0}.correct{color:#7bff9d}.wrong{color:var(--err)}.answer{color:var(--text);font-size:20px}.tag{font-size:12px;border:1px solid var(--edge);padding:3px 7px;border-radius:20px;color:var(--muted)}.progress{color:var(--muted);font-size:12px}.section{margin:15px 0}.section b{color:var(--text)}.section li{margin:5px 0}.links a{color:var(--accent);margin-right:18px}.filtergrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.scroll{max-height:480px;overflow:auto}.listrow{width:100%;display:flex;gap:10px;padding:9px;border-bottom:1px solid var(--edge);align-items:flex-start;background:transparent}.listrow span{flex:1}.detail{white-space:pre-wrap}.pill{display:inline-block;padding:2px 6px;background:var(--edge);border-radius:3px}.hide{display:none!important}table{border-collapse:collapse;width:100%;color:var(--text);font-size:13px}td,th{padding:7px;border-bottom:1px solid var(--edge);text-align:left;vertical-align:top}th{color:var(--accent)}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}@media(max-width:540px){.grid,.filtergrid{grid-template-columns:1fr}main{padding:14px 11px 44px}.question{font-size:19px}h1{font-size:21px}.kpi{min-width:110px}}
-</style></head><body><main id="app"><h1>TRIVIA TRAINER // 2.6</h1><p class="status">Loading terminal canon…</p></main><script>
+.hfDate{font-size:clamp(34px,8vw,60px);text-align:center;margin:32px 0}.hfDot{display:inline-block;width:11px;height:11px;border:1px solid #aaffaa45;border-radius:50%;margin-right:5px}.hfTags{gap:6px}.hfGrade label{flex:1;min-width:120px;padding:8px;border:1px solid var(--edge);border-radius:4px}.hfGrade input{width:auto}.hfGrade label:has(input:checked){border-color:var(--accent);color:var(--text)}.hfGrade label:has(input:disabled){opacity:.5}#hfGradeForm .panel{margin:10px 0} </style></head><body><main id="app"><h1>TRIVIA TRAINER // 2.8</h1><p class="status">Loading terminal canon…</p></main><script>
 'use strict';
 const app=document.getElementById('app'),HIST='Historia de la Física',STORE='trivia_web_v2';let D,S,mode='',pool=[],current=null,session=null,filter={},promptUsed=false,tries=0;
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -11,17 +11,17 @@ const qState=id=>S.q[id]||null, aState=id=>S.a[id]||null, regular=q=>q.category!
 const prefs=()=>S.prefs||{},save=()=>{try{localStorage.setItem(STORE,JSON.stringify(S))}catch(e){console.warn('Storage error',e)}};
 function initialize(){let old;try{old=JSON.parse(localStorage.getItem(STORE))}catch{};S=old&&old.version===2?old:{version:2,q:{},a:{},attempts:[],association_attempts:[],customQuestions:[],customAssociations:[],sessions:[],prefs:{},seeded:false};
 if(!S.seeded){for(const r of D.learning_state||[])S.q[r.question_id]={...r};for(const r of D.association_learning_state||[])S.a[r.association_id]={...r};S.seeded=true;save()};
-D.questions=[...D.questions,...(S.customQuestions||[])];D.associations=[...D.associations,...(S.customAssociations||[])];
+hfMigrate();D.questions=[...D.questions,...(S.customQuestions||[]).filter(q=>q.category!==HIST)];D.associations=[...D.associations,...(S.customAssociations||[])];
 }
-function mainNav(label='← Menu'){return `<div class="top"><button type="button" onclick="home()">${label}</button><span class="tag">TRIVIA TRAINER 2.6</span></div>`}
+function mainNav(label='← Menu'){return `<div class="top"><button type="button" onclick="home()">${label}</button><span class="tag">TRIVIA TRAINER 2.8</span></div>`}
 function isDue(s,type='q'){return !!(s&&(type==='q'?s.next_review:s.due_at)&&date(type==='q'?s.next_review:s.due_at)<=now())}
 function metrics(hist=false){const qs=D.questions.filter(hist?historic:regular),ids=new Set(qs.map(q=>q.id)),ls=qs.map(q=>qState(q.id)),attempts=[...D.attempts,...S.attempts].filter(a=>ids.has(Number(a.question_id)));return {total:qs.length,unseen:ls.filter(s=>!s||!Number(s.times_seen)).length,due:ls.filter(s=>isDue(s)).length,weak:ls.filter(s=>s&&Number(s.mastery)<60).length,att:attempts.length,correct:attempts.filter(a=>Number(a.correct)===1).length}}
 function statTiles(m){return `<div class="kpis"><div class="kpi"><span>Bank</span><strong>${m.total}</strong></div><div class="kpi"><span>Unseen</span><strong>${m.unseen}</strong></div><div class="kpi"><span>Due</span><strong>${m.due}</strong></div><div class="kpi"><span>Weak</span><strong>${m.weak}</strong></div></div><p class="muted">All-time ${m.correct}/${m.att} · ${m.att?Math.round(100*m.correct/m.att):0}% correct</p>`}
-function home(){current=null;session=null;let m=metrics();app.innerHTML=`<h1>TRIVIA TRAINER // 2.6</h1><p class="muted">Terminal parity edition · offline-ready · progress on this device</p>${statTiles(m)}<div class="line"></div><div class="grid">
+function home(){hfPhase='';current=null;session=null;let m=metrics();app.innerHTML=`<h1>TRIVIA TRAINER // 2.8</h1><p class="muted">Terminal parity edition · offline-ready · progress on this device</p>${statTiles(m)}<div class="line"></div><div class="grid">
 <button onclick="start('quick')">1. Quick Play · Endless</button><button onclick="start('learn')">2. Learn New</button><button onclick="start('review')">3. Review Due</button><button onclick="start('weak')">4. Weak Areas</button><button onclick="chooseCategory()">5. Play by Category</button><button onclick="chooseAssociations()">6. Association Drill</button><button onclick="statistics()">7. Statistics</button><button onclick="addForm()">8. Add Question</button><button onclick="importScreen()">9. Import CSV</button><button onclick="histMenu()">10. Historia de la Física UCM</button><button class="primary" onclick="start('pasapalabra',{category:'Pasapalabra'})">11. Pasapalabra · Definiciones</button>
 </div><div class="line"></div><div class="row"><button onclick="exportProgress()">↓ Export Progress</button><button onclick="exportBank()">↓ Export Full Bank</button><button onclick="settings()">⚙ Settings / Backup</button></div><p class="small muted">Primary data: terminal database. Existing phone data is never cleared automatically. No cross-device sync: export/import backups manually.</p>`}
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function start(m, opts={}){mode=m;filter=opts;const hist=!!opts.hist;let all=D.questions.filter(opts.category==='Pasapalabra'?q=>q.category==='Pasapalabra':hist?historic:regular);if(opts.category)all=all.filter(q=>q.category===opts.category);if(opts.subcategory)all=all.filter(q=>q.subcategory===opts.subcategory);if(opts.topic)all=all.filter(q=>q.topic===opts.topic);if(opts.minDifficulty)all=all.filter(q=>Number(q.difficulty)>=Number(opts.minDifficulty));if(opts.maxDifficulty)all=all.filter(q=>Number(q.difficulty)<=Number(opts.maxDifficulty));if(opts.datesOnly)all=all.filter(q=>q.topic==='Fechas → personaje');
+function start(m, opts={}){if(opts.hist){histMenu();return}mode=m;filter=opts;const hist=!!opts.hist;let all=D.questions.filter(opts.category==='Pasapalabra'?q=>q.category==='Pasapalabra':hist?historic:regular);if(opts.category)all=all.filter(q=>q.category===opts.category);if(opts.subcategory)all=all.filter(q=>q.subcategory===opts.subcategory);if(opts.topic)all=all.filter(q=>q.topic===opts.topic);if(opts.minDifficulty)all=all.filter(q=>Number(q.difficulty)>=Number(opts.minDifficulty));if(opts.maxDifficulty)all=all.filter(q=>Number(q.difficulty)<=Number(opts.maxDifficulty));if(opts.datesOnly)all=all.filter(q=>q.topic==='Fechas → personaje');
 if(m==='learn')all=all.filter(q=>!qState(q.id)||!Number(qState(q.id).times_seen));if(m==='review')all=all.filter(q=>isDue(qState(q.id))).sort((a,b)=>Number(qState(a.id)?.mastery||0)-Number(qState(b.id)?.mastery||0));if(m==='weak')all=all.filter(q=>qState(q.id)&&Number(qState(q.id).mastery)<60).sort((a,b)=>Number(qState(a.id)?.mastery||0)-Number(qState(b.id)?.mastery||0));
 if(!all.length){app.innerHTML=mainNav()+'<h2>No matching questions</h2><p class="muted">Nothing due, unseen, weak, or matching these filters.</p>';return};pool=m==='review'||m==='weak'?all:shuffle(all);session={id:crypto.randomUUID?crypto.randomUUID():String(now()),mode:m,started_at:new Date().toISOString(),correct:0,answered:0,hist};next()}
 function next(){if(!pool.length){if(mode==='quick'||mode==='category'||mode==='hist_all'||mode==='pasapalabra'){pool=shuffle(D.questions.filter(q=>(filter.category==='Pasapalabra'?x=>x.category==='Pasapalabra':filter.hist?historic:regular)(q)&&(!filter.category||q.category===filter.category)&&(!filter.subcategory||q.subcategory===filter.subcategory)&&(!filter.topic||q.topic===filter.topic)))}else{finish();return}};current={type:'q',data:pool.shift()};tries=0;promptUsed=false;drawQuestion()}
@@ -43,14 +43,12 @@ function result(good,raw,hadMiss=false){let q=current.data;app.innerHTML=`${main
 document.addEventListener('keydown',e=>{if(e.key!=='Enter'||e.repeat||e.isComposing||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;if(!document.getElementById('nextButton'))return;if(e.target.closest('input,textarea,select,[contenteditable=true]'))return;e.preventDefault();document.getElementById('nextButton').click()});
 function finish(){if(session){session.ended_at=new Date().toISOString();S.sessions.push({...session});save()}app.innerHTML=`${mainNav()}<h2>Session complete</h2><p>${session?.correct||0}/${session?.answered||0} correct</p><div class="row"><button onclick="home()">Main menu</button>${mode==='quick'?'<button onclick="start(\'quick\')">Keep playing</button>':''}</div>`}
 function chooser(title,list,onchange){let values=[...new Set(list.filter(x=>x!=null&&x!==''))].sort((a,b)=>String(a).localeCompare(String(b)));return `<label>${title}<select id="${onchange}" onchange="refreshFilters()"><option value="">All</option>${values.map(s=>`<option value="${esc(s)}">${esc(s)}</option>`).join('')}</select></label>`}
-function chooseCategory(hist=false){let all=D.questions.filter(hist?historic:regular),cs=[...new Set(all.map(q=>q.category))];app.innerHTML=mainNav()+`<h2>${hist?'Study by Epoch':'Play by Category'}</h2><p class="muted">Filter by category, subcategory, topic and difficulty.</p><div class="filtergrid"><div id="catWrap">${hist?'':chooser('Category',cs,'cat')}</div><div id="subWrap"></div><div id="topicWrap"></div></div><div class="filtergrid"><label>Minimum difficulty<select id="minDif">${Array.from({length:11},(_,i)=>`<option value="${i}">${i||'Any'}</option>`).join('')}</select></label><label>Maximum difficulty<select id="maxDif">${Array.from({length:11},(_,i)=>`<option value="${i}" ${i===10?'selected':''}>${i||0}</option>`).join('')}</select></label></div><p id="available" class="muted"></p><button class="primary" onclick="launchCategory(${hist})">Start selected →</button>`;refreshFilters(hist)}
+function chooseCategory(hist=false){if(hist){histMenu();return}let all=D.questions.filter(hist?historic:regular),cs=[...new Set(all.map(q=>q.category))];app.innerHTML=mainNav()+`<h2>${hist?'Study by Epoch':'Play by Category'}</h2><p class="muted">Filter by category, subcategory, topic and difficulty.</p><div class="filtergrid"><div id="catWrap">${hist?'':chooser('Category',cs,'cat')}</div><div id="subWrap"></div><div id="topicWrap"></div></div><div class="filtergrid"><label>Minimum difficulty<select id="minDif">${Array.from({length:11},(_,i)=>`<option value="${i}">${i||'Any'}</option>`).join('')}</select></label><label>Maximum difficulty<select id="maxDif">${Array.from({length:11},(_,i)=>`<option value="${i}" ${i===10?'selected':''}>${i||0}</option>`).join('')}</select></label></div><p id="available" class="muted"></p><button class="primary" onclick="launchCategory(${hist})">Start selected →</button>`;refreshFilters(hist)}
 function refreshFilters(hist=!!document.querySelector('#catWrap')?.dataset.hist){let wrap=document.getElementById('catWrap');if(!wrap)return;wrap.dataset.hist=hist?'1':'';hist=wrap.dataset.hist==='1';let c=document.getElementById('cat')?.value||'',s=document.getElementById('sub')?.value||'',all=D.questions.filter(q=>(hist?historic(q):regular(q))&&(!c||q.category===c));document.getElementById('subWrap').innerHTML=chooser('Subcategory',all.map(q=>q.subcategory),'sub');let sel=document.getElementById('sub');if([...sel.options].some(o=>o.value===s))sel.value=s;all=all.filter(q=>!sel.value||q.subcategory===sel.value);document.getElementById('topicWrap').innerHTML=chooser('Topic',all.map(q=>q.topic),'topic');document.getElementById('available').innerText=all.length+' questions in selection'}
 function launchCategory(hist){let opts={hist,category:document.getElementById('cat')?.value||'',subcategory:document.getElementById('sub')?.value||'',topic:document.getElementById('topic')?.value||'',minDifficulty:document.getElementById('minDif').value,maxDifficulty:document.getElementById('maxDif').value};start(hist?'hist_all':'category',opts)}
 function chooseAssociations(){let groups=[...new Set(D.associations.map(a=>a.subcategory).filter(Boolean))].sort();app.innerHTML=mainNav()+`<h2>Association Drill</h2><p class="muted">COUNTRY → CAPITAL · ARTWORK → ARTIST · OPERA → COMPOSER and more. Review due prioritized.</p><label>Subcategory<select id="assocCat"><option value="">All associations</option>${groups.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('')}</select></label><label>Mode<select id="assocMode"><option value="due">Due first / mixed</option><option value="all">All associations</option><option value="new">Unseen only</option><option value="weak">Previously incorrect</option></select></label><button class="primary" onclick="startAssoc()">Start →</button>`}
 function startAssoc(){mode='assoc';let sub=document.getElementById('assocCat').value,m=document.getElementById('assocMode').value;filter={sub,m};let arr=D.associations.filter(a=>!sub||a.subcategory===sub);if(m==='due'){let due=arr.filter(a=>isDue(aState(a.id),'a'));arr=due.length?due:arr}else if(m==='new')arr=arr.filter(a=>!aState(a.id));else if(m==='weak')arr=arr.filter(a=>Number(aState(a.id)?.incorrect_count||0)>0);if(!arr.length){app.innerHTML=mainNav()+'<p>No matching associations.</p>';return}pool=shuffle(arr);session={id:String(now()),mode:'assoc',started_at:new Date().toISOString(),answered:0,correct:0};nextAssoc()}
 function nextAssoc(){if(!pool.length){finish();return}let a=pool.shift(),rev=String(a.direction).toLowerCase()==='reverse';current={type:'a',data:a,reverse:rev};tries=0;let left=rev?a.right_item:a.left_item;app.innerHTML=mainNav()+`<p class="progress">ASSOCIATION · ${esc(a.category)} / ${esc(a.subcategory)} · ${session.answered} answered</p><div class="question">${esc(left)} → ?</div><form id="answerForm"><input id="answerInput" placeholder="Answer" autocomplete="off"><div class="row" style="margin-top:10px"><button class="primary">Check ↵</button></div></form><p id="feedback" class="muted"></p>`;document.getElementById('answerForm').addEventListener('submit',e=>{e.preventDefault();let u=document.getElementById('answerInput').value.trim();if(!u)u='I don\'t know';let truth=rev?a.left_item:a.right_item,extra=rev?a.left_accept:a.right_accept;if(matching(u,truth,[a.accept,extra,rev?a.left_item_es:a.right_item_es].filter(Boolean).join('|')))record(true,u,tries>0);else{tries++;if(tries>=2)record(false,u,true);else{recordFailedAttempt(u);document.getElementById('feedback').innerText='Incorrect (attempt 1/2 recorded) — one more attempt.';document.getElementById('answerInput').value='';}}});document.getElementById('answerInput').focus()}
-function histMenu(){let m=metrics(true);app.innerHTML=`${mainNav()}<h2>HISTORIA DE LA FÍSICA UCM</h2><p class="muted">Separate module · never mixed into general play</p>${statTiles(m)}<div class="grid"><button onclick="start('hist_all',{hist:true})">1. Study All</button><button onclick="start('learn',{hist:true})">2. Learn New</button><button onclick="start('review',{hist:true})">3. Review Due</button><button onclick="start('weak',{hist:true})">4. Weak Areas</button><button onclick="chooseCategory(true)">5. Study by Epoch</button><button onclick="start('hist_dates',{hist:true,datesOnly:true})">6. Fechas → físico</button><button onclick="dateList()">7. Lista Fechas ↔ físico</button><button class="primary" onclick="majorMenu()">8. Major · 00–99</button></div>`}
-
 // Major is a self-contained UCM module; no entries are added to D.questions.
 const MAJOR_NAMES=[
 'Ruru','Rata','Rana','Remy','Orca','Rolly','Erizo','Rajah','Oruga','Rabo',
@@ -74,7 +72,6 @@ function majorSubmit(e){e.preventDefault();let c=majorCard,v=document.getElement
 function majorResult(good,v){let c=majorCard,m=majorState(),stat=m[c.dir];stat.attempts++;if(good)stat.correct++;m.history.push({number:c.n,direction:c.dir,correct:good,tries:majorTries+1,date:new Date().toISOString()});if(m.history.length>5000)m.history=m.history.slice(-5000);majorCompleted++;if(good&&majorTries===0)majorCorrect++;save();let answer=c.dir==='forward'?MAJOR_NAMES[c.n]:majorNum(c.n);app.innerHTML=`${mainNav()}<div class="progress">MAJOR · ${majorCompleted}/100</div><div class="panel"><h2 class="${good?'correct':'wrong'}">${good?'✓ Correcto':'✗ Incorrecto'}</h2><p class="answer">${majorNum(c.n)} → ${esc(MAJOR_NAMES[c.n])}</p><p class="muted">${good&&majorTries?'Acertado al segundo intento.':!good?'Respuesta correcta: '+esc(answer):'Acertado al primer intento.'}</p><button class="primary" id="majorContinue">Siguiente → ↵</button> <button onclick="majorMenu()">Salir</button></div>`;document.getElementById('majorContinue').focus();document.getElementById('majorContinue').onclick=majorNext;document.onkeydown=function(ev){if(ev.key==='Enter'&&document.getElementById('majorContinue')){ev.preventDefault();document.onkeydown=null;majorNext()}}}
 function majorTable(){document.onkeydown=null;app.innerHTML=`${mainNav()}<h2>Major · tabla 00–99</h2><p class="muted">Correspondencias de tu imagen original. Se interpreta la última casilla de 30–39 como 39 → Moby.</p><div class="row"><button class="primary" onclick="majorMenu()">← Menú Major</button><button onclick="majorStart('mixed')">Practicar mixto</button></div><div class="panel" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:8px">${MAJOR_NAMES.map((name,i)=>`<div style="border-bottom:1px solid var(--edge);padding:5px"><b>${majorNum(i)}</b> · ${esc(name)}</div>`).join('')}</div>`}
 
-function dateList(){let arr=D.questions.filter(q=>historic(q)&&q.topic==='Fechas → personaje');const rx=/¿Qué personaje o acontecimiento corresponde a las fechas (.+?)\?/;let vals=arr.map(q=>({dates:q.question.match(rx)?.[1]||q.question,q})).sort((a,b)=>{const order=[1753,1754,1755,1756,1757,1758,1759,1760,1761,1762,1763,1764,1765,1766,1767,1768,1771,1772,1773,1775,1776,1774,1777,1799,1779,1778,1780,1781,1782,1783,1800,1801,1802,1785,1786,1784,1803,1804,1805,1789,1806,1807,1790,1808,1809,1810,1811,1812,1813,1814,1815,1791,1816,1817,1792,1794,1818,1819,1820,1821,1822,1823,1824,1795,1825,1826,1793,1827,1828,1829,1830,1796,1831,1832,1833,1834,1835,1836,1837,1838,1839,1840,1841,1842,1843,1844,1845,1846,1847,1848];return order.indexOf(a.q.id)-order.indexOf(b.q.id)});app.innerHTML=mainNav()+`<h2>Lista Fechas ↔ físico (${vals.length})</h2><label>Search date / person / epoch<input id="dateSearch" placeholder="e.g. 1642, Newton, Grecia"></label><div id="dates" class="scroll"></div>`;document.getElementById('dateSearch').addEventListener('input',drawDates);function drawDates(){let v=norm(document.getElementById('dateSearch').value);let matches=vals.filter(o=>norm(o.dates+' '+o.q.answer+' '+o.q.subcategory).includes(v));document.getElementById('dates').innerHTML=matches.map(o=>`<details class="panel"><summary><b>${esc(o.dates)}</b> — ${esc(o.q.answer)} <span class="muted small">${esc(o.q.subcategory)}</span></summary><p>${esc(o.q.explanation)}</p>${cards(o.q)}</details>`).join('')||'No matches'}drawDates()}
 function statistics(){let all=[...D.attempts,...S.attempts],assoc=[...D.association_attempts,...S.association_attempts],cats=[...new Set(D.questions.map(q=>q.category))].sort();const rows=cats.map(cat=>{let ids=new Set(D.questions.filter(q=>q.category===cat).map(q=>q.id)),aa=all.filter(a=>ids.has(Number(a.question_id))),n=D.questions.filter(q=>ids.has(q.id)).length;return `<tr><td>${esc(cat)}</td><td>${n}</td><td>${aa.length}</td><td>${aa.length?Math.round(aa.filter(a=>Number(a.correct)).length/aa.length*100)+'%':'—'}</td></tr>`}).join('');let weak=D.questions.filter(q=>qState(q.id)&&Number(qState(q.id).mastery)<60).sort((a,b)=>Number(qState(a.id).mastery)-Number(qState(b.id).mastery)).slice(0,30);app.innerHTML=mainNav()+`<h2>Statistics</h2>${statTiles(metrics())}<p>History of Physics: ${metrics(true).total} questions · ${metrics(true).due} due</p><div class="kpis"><div class="kpi">Association attempts<strong>${assoc.length}</strong></div><div class="kpi">Association accuracy<strong>${assoc.length?Math.round(100*assoc.filter(a=>Number(a.correct)).length/assoc.length):0}%</strong></div><div class="kpi">Sessions<strong>${D.sessions.length+S.sessions.length}</strong></div><div class="kpi">New local attempts<strong>${S.attempts.length}</strong></div></div><h3>PER CATEGORY</h3><table><thead><tr><th>Category</th><th>Bank</th><th>Attempts</th><th>Accuracy</th></tr></thead><tbody>${rows}</tbody></table><h3>LOWEST MASTERY · 30</h3><div class="scroll">${weak.map(q=>`<p><span class="tag">${Number(qState(q.id).mastery)||0}%</span> ${esc(q.answer)} <span class="muted">${esc(q.category)}</span></p>`).join('')}</div>`}
 function addForm(){app.innerHTML=mainNav()+`<h2>Add Question</h2><p class="muted">Adds locally to this device. Export Full Bank to preserve changes for deployment.</p><form id="addQ"><label>Question<input name="question" required></label><label>Answer<input name="answer" required></label><div class="filtergrid"><label>Category<input name="category" value="History" required></label><label>Subcategory<input name="subcategory"></label><label>Topic<input name="topic"></label></div><label>Difficulty (1–10)<input name="difficulty" type="number" min="1" max="10" value="5"></label><label>Accepted aliases, separated by |<input name="accept"></label><label>INFO / Explanation<textarea name="explanation"></textarea></label><label>3 ANCHORS (one per line)<textarea name="anchors"></textarea></label><button class="primary">Add question</button></form><p id="addMsg"></p>`;document.getElementById('addQ').addEventListener('submit',e=>{e.preventDefault();let o=Object.fromEntries(new FormData(e.target).entries());let a=o.anchors.split('\n').map(s=>s.trim()).filter(Boolean);delete o.anchors;let q={...o,id:nextId(),difficulty:Math.max(1,Math.min(10,Number(o.difficulty)||5)),anchors_json:JSON.stringify({en:a.slice(0,3),es:[]}),connections:a.join('|'),question_es:'',answer_es:'',explanation_es:'',metadata_json:'{}',notable_works_json:'{}'};D.questions.push(q);S.customQuestions.push(q);save();document.getElementById('addMsg').textContent='✓ Added locally: '+q.id;e.target.reset()})}
 function nextId(){return Math.max(0,...D.questions.map(q=>Number(q.id)||0))+1}
@@ -86,5 +83,236 @@ function exportProgress(){download('trivia_progress_v2.json',S)}
 function exportBank(){let merged={...D,learning_state:Object.values(S.q),association_learning_state:Object.values(S.a),attempts:[...D.attempts,...S.attempts],association_attempts:[...D.association_attempts,...S.association_attempts],sessions:[...D.sessions,...S.sessions]};download('trivia_complete_export.json',merged)}
 function settings(){app.innerHTML=mainNav()+`<h2>Settings & Backup</h2><p>Progress is stored in this browser only; use Export Progress before clearing site data or switching devices.</p><div class="row"><button onclick="exportProgress()">↓ Export Progress</button><button onclick="exportBank()">↓ Export Full Bank</button></div><h3>RESTORE A PREVIOUS V2 BACKUP</h3><input type="file" accept=".json" id="restoreFile"><button onclick="restore()">Restore backup (replaces local V2 state)</button><p class="wrong">This only replaces local progress and local additions, not the terminal source data.</p><p id="restoreMsg"></p>`}
 async function restore(){let f=document.getElementById('restoreFile').files[0];if(!f)return;try{let x=JSON.parse(await f.text());if(x.version!==2||!x.q||!x.a||!Array.isArray(x.attempts))throw Error('Not a V2 progress backup');if(!confirm('Replace this device’s local V2 progress with the selected backup?'))return;localStorage.setItem(STORE,JSON.stringify(x));location.reload()}catch(e){document.getElementById('restoreMsg').textContent='Invalid backup: '+e.message}}
-async function init(){try{let r=await fetch('./data.json',{cache:'no-store'});if(!r.ok)throw Error('data.json HTTP '+r.status);D=await r.json();if(!Array.isArray(D.questions)||!Array.isArray(D.associations))throw Error('Invalid bank structure');initialize();home();if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(console.warn)}catch(e){app.innerHTML=`<h1>LOAD ERROR</h1><p class="wrong">${esc(e.message)}</p>`}}init();
+// UCM Historia de la Física 2026–27. Only date-to-answer study directions.
+const HF_THEMES={'1':'Modelos de universo','2':'Modelos de materia','3':'Empirismo y método científico','4':'Mecánica clásica, determinismo y caos','5':'Calor, trabajo y entropía','6':'Electromagnetismo y luz','7':'Electrónica, física computacional e IA','8':'Relatividad y mecánica cuántica','H':'Contexto histórico'};
+const HF_STATUS={active:'Activo',optional:'Opcional',review:'Pendiente de validación'};
+let hfOptions={type:'person',topic:'',priority:'',status:'all',crucial:false,learning:'all',order:'priority'},hfQueue=[],hfCurrent=null,hfRaw='',hfPhase='',hfSession=null;
+function hfMerge(a,b,id){
+  if(!a)return {...b,question_id:id};
+  if(!b)return {...a,question_id:id};
+  const r={...(String(a.last_seen||'')>=String(b.last_seen||'')?a:b),question_id:id};
+  for(const k of ['times_seen','correct_count','incorrect_count'])r[k]=Number(a[k]||0)+Number(b[k]||0);
+  r.mastery=mastery(r);return r;
+}
+function hfMigrate(){
+  const cfg=D.historyPhysics;if(!cfg||S.hfMigrationVersion===cfg.version)return;
+  S.hfArchive=S.hfArchive||{q:{},attempts:[]};
+  S.hfArchive.q=S.hfArchive.q||{};
+  S.hfArchive.attempts=S.hfArchive.attempts||[];
+  S.hfMnemonics=S.hfMnemonics||{};
+  const map=cfg.migration.map, stale=new Set(cfg.migration.retiredIds.map(String));
+  for(const id of stale){
+    if(S.q[id]){
+      if(map[id]!==undefined){let dest=map[id];S.q[dest]=hfMerge(S.q[dest],S.q[id],dest);}
+      else S.hfArchive.q[id]=S.q[id];
+      delete S.q[id];
+    }
+  }
+  S.attempts=(S.attempts||[]).flatMap(a=>{
+    const id=String(a.question_id);
+    if(!stale.has(id))return [a];
+    if(map[id]!==undefined)return [{...a,hf_original_question_id:a.question_id,question_id:map[id]}];
+    S.hfArchive.attempts.push(a);return [];
+  });
+  S.hfMigrationVersion=cfg.version;save();
+}
+function hfRecords(){return D.questions.filter(q=>q.hf_id&&q.category===HIST)}
+function hfMnemonic(q){
+  const override=S.hfMnemonics?.[q.hf_id];
+  if(override&&override.date===q.hf_date)return {text:override.text,state:override.text?'personal':'pending'};
+  return {text:q.hf_mnemonic||'',state:q.hf_mnemonic_state};
+}
+function hfWords(dt){
+  const nums=dt.match(/\d+/g)||[];
+  if(/^\d{1,4}\/\d{1,2}–\d{1,4}$/.test(dt))return nums.map(n=>majorNum(Number(n)%100)+' '+MAJOR_NAMES[Number(n)%100]).join(' / ');
+  if(!/^\d{1,4}(?:–\d{1,4})?(?:\s*a\.C\.)?$/.test(dt))return '';
+  return nums.map(n=>majorNum(Number(n)%100)+' '+MAJOR_NAMES[Number(n)%100]).join(' + ');
+}
+function hfTags(q){
+  const colors=D.historyPhysics.source.legend;
+  return '<div class="row hfTags">'+q.hf_topics.map(t=>'<span class="tag hfTopic"><span class="hfDot" style="background:'+esc(colors[t]||'#6B7280')+'"></span>'+esc(t==='H'?HF_THEMES[t]:t+' · '+HF_THEMES[t])+'</span>').join('')+
+  '<span class="tag">'+esc(q.hf_priority)+'</span><span class="tag '+(q.hf_status==='review'?'wrong':'')+'">'+esc(HF_STATUS[q.hf_status]||q.hf_status)+'</span>'+(q.hf_crucial?'<span class="tag" style="color:'+esc(colors.star)+'">★ Experimento crucial</span>':'')+'</div>';
+}
+function hfFilter(o){
+  return hfRecords().filter(q=>{
+    if(q.hf_type!==o.type || (o.topic&&!q.hf_topics.includes(o.topic)) || (o.priority&&q.hf_priority!==o.priority) ||
+      (o.status!=='all'&&q.hf_status!==o.status) || (o.crucial&&!q.hf_crucial))return false;
+    const s=qState(q.id);
+    if(o.learning==='new')return !s||!Number(s.times_seen);
+    if(o.learning==='due')return isDue(s);
+    if(o.learning==='errors')return Number(s?.incorrect_count||0)>0;
+    if(o.learning==='mnemonic')return !hfMnemonic(q).text;
+    return true;
+  });
+}
+function hfGroup(records){
+  const groups=new Map();
+  for(const q of records){
+    const key=q.hf_type==='person'?q.hf_id:q.hf_date;
+    if(!groups.has(key))groups.set(key,{key,date:q.hf_date,type:q.hf_type,items:[]});
+    groups.get(key).items.push(q);
+  }
+  return [...groups.values()];
+}
+function hfGroups(o){
+  const groups=hfGroup(hfFilter(o));
+  if(o.order==='random')return shuffle(groups);
+  const rank=g=>Math.min(...g.items.map(q=>Number(q.hf_priority.slice(1))));
+  // Random within each priority, but never move P2 before P1.
+  return shuffle(groups).sort((a,b)=>rank(a)-rank(b));
+}
+function histMenu(){
+  hfPhase='';const m=metrics(true),rs=hfRecords(),ev=rs.filter(q=>q.hf_type==='event'),people=rs.filter(q=>q.hf_type==='person');
+  app.innerHTML=mainNav()+`<h2>HISTORIA DE LA FÍSICA UCM · 2026–27</h2>
+  <div class="kpis"><div class="kpi"><span>Personajes</span><strong>${people.length}</strong></div><div class="kpi"><span>Hitos</span><strong>${ev.length}</strong></div><div class="kpi"><span>Años activos</span><strong>${hfGroup(ev.filter(q=>q.hf_status==='active')).length}</strong></div><div class="kpi"><span>★ Cruciales</span><strong>${ev.filter(q=>q.hf_crucial).length}</strong></div></div>
+  <p class="muted small">${m.unseen} registros sin estudiar · ${m.due} para repasar · ${m.correct}/${m.att} aciertos individuales</p>
+  <div class="grid"><button class="primary" onclick="hfConfigure('person')">A. Fechas vitales → físico</button><button class="primary" onclick="hfConfigure('event')">B. Año → hito histórico</button><button onclick="hfConfigure('person','due')">Repasar personajes pendientes</button><button onclick="hfConfigure('event','errors')">Repasar errores de hitos</button><button onclick="hfReference()">Consultar todo el temario</button><button onclick="majorMenu()">MAJOR · 00–99</button><button onclick="hfStats()">Estadísticas y asociaciones MAJOR</button></div>
+  <p class="muted small">Todo el temario incluye las entradas activas, opcionales y pendientes de validación. Los 15 experimentos cruciales llevan ★. No se formulan preguntas en sentido inverso.</p>`;
+}
+const hfSelect=(id,items,value)=>`<select id="${id}" onchange="hfReadOptions()">${items.map(([v,t])=>`<option value="${esc(v)}" ${String(v)===String(value)?'selected':''}>${esc(t)}</option>`).join('')}</select>`;
+function hfConfigure(type,learning='all'){
+  hfPhase='';hfOptions={...hfOptions,type,learning,crucial:false};
+  hfRenderConfig();
+}
+function hfRenderConfig(){
+  const o=hfOptions;
+  app.innerHTML=mainNav()+`<button onclick="histMenu()">← Historia de la Física</button><h2>${o.type==='person'?'A · Fechas vitales → físico':'B · Año → hito histórico'}</h2>
+  <div class="filtergrid">
+    <label>Modalidad${hfSelect('hfType',[['person','Fechas vitales → físico'],['event','Año → hito histórico']],o.type)}</label>
+    <label>Tema${hfSelect('hfTopic',[['','Todos los temas'],...Object.entries(HF_THEMES).map(([v,t])=>[v,(v==='H'?'':v+' · ')+t])],o.topic)}</label>
+    <label>Prioridad${hfSelect('hfPriority',[['','Todas (P1, P2, P3)'],['P1','P1 · Máxima'],['P2','P2 · Alta'],['P3','P3 · Complementaria']],o.priority)}</label>
+    <label>Temario${hfSelect('hfStatus',[['all','Todo el temario'],['active','Solo activos'],['optional','Solo opcionales'],['review','Pendientes de validación']],o.status)}</label>
+    <label>Aprendizaje${hfSelect('hfLearning',[['all','Todos los registros'],['new','Solo nuevos'],['due','Repaso pendiente'],['errors','Errores previos'],['mnemonic','Sin asociación MAJOR']],o.learning)}</label>
+    <label>Orden${hfSelect('hfOrder',[['priority','P1 → P2 → P3'],['random','Aleatorio']],o.order)}</label>
+  </div>
+  <label class="row"><input id="hfCrucial" type="checkbox" style="width:auto" onchange="hfReadOptions()" ${o.crucial?'checked':''} ${o.type==='person'?'disabled':''}> ★ Solo experimentos cruciales</label>
+  <p id="hfCount" class="muted"></p><button id="hfLaunch" class="primary" onclick="hfStart()">Empezar →</button>
+  <button onclick="hfResetFilters()">Restablecer filtros</button><p class="small muted">En hitos, se agrupan los registros de la selección que comparten fecha; se evalúa cada acontecimiento por separado.</p>`;
+  hfCount();
+}
+function hfReadOptions(){
+  const v=id=>document.getElementById(id).value;
+  const oldType=hfOptions.type;
+  Object.assign(hfOptions,{type:v('hfType'),topic:v('hfTopic'),priority:v('hfPriority'),status:v('hfStatus'),learning:v('hfLearning'),order:v('hfOrder'),crucial:document.getElementById('hfCrucial').checked});
+  if(hfOptions.type==='person')hfOptions.crucial=false;
+  if(oldType!==hfOptions.type)hfRenderConfig();else hfCount();
+}
+function hfResetFilters(){hfOptions={type:hfOptions.type,topic:'',priority:'',status:'all',crucial:false,learning:'all',order:'priority'};hfRenderConfig()}
+function hfCount(){
+  const rows=hfFilter(hfOptions),groups=hfGroup(rows);
+  document.getElementById('hfCount').textContent=groups.length+' tarjetas · '+rows.length+' registros ('+rows.filter(q=>q.hf_status==='active').length+' activos, '+rows.filter(q=>q.hf_status==='optional').length+' opcionales, '+rows.filter(q=>q.hf_status==='review').length+' pendientes de validación)';
+  document.getElementById('hfLaunch').disabled=!groups.length;
+}
+function hfStart(){
+  hfQueue=hfGroups(hfOptions);
+  if(!hfQueue.length)return;
+  hfSession={id:'hf-'+now(),mode:'hf_'+hfOptions.type,started_at:new Date().toISOString(),hist:true,answered:0,correct:0,cards:0,full:0,totalCards:hfQueue.length};
+  // Keep the existing spaced repetition and session storage.
+  session=hfSession;mode=hfSession.mode;hfNext();
+}
+function hfNext(){
+  if(!hfQueue.length){hfFinish();return}
+  hfCurrent=hfQueue.shift();hfRaw='';hfPhase='question';
+  app.innerHTML=mainNav()+`<div class="top"><button onclick="hfFinish()">Terminar sesión</button><span class="progress">${hfSession.cards}/${hfSession.totalCards} tarjetas</span></div>
+  <div class="question hfDate">${esc(hfCurrent.date)}</div>
+  <form id="hfAnswerForm"><label for="hfInput">${hfCurrent.type==='person'?'Nombre del personaje':'Acontecimientos y protagonistas que recuerdas'}</label>
+  ${hfCurrent.type==='person'?'<input id="hfInput" autocomplete="off" autocapitalize="off">':'<textarea id="hfInput" autocomplete="off" placeholder="Escribe todo lo que recuerdes…"></textarea>'}
+  <button class="primary" style="margin-top:10px" type="submit">${hfCurrent.type==='person'?'Comprobar ↵':'Comprobar y evaluar'}</button>
+  </form>`;
+  document.getElementById('hfAnswerForm').addEventListener('submit',e=>{e.preventDefault();hfSubmit()});
+  document.getElementById('hfInput').focus();
+}
+function hfSubmit(){
+  if(hfPhase!=='question')return;
+  hfRaw=document.getElementById('hfInput').value.trim();
+  if(hfCurrent.type==='person'){
+    const q=hfCurrent.items[0];
+    const good=hfPersonMatch(hfRaw,q);
+    updateQ(q,good,hfRaw);
+    hfSession.cards++;hfSession.answered++;if(good){hfSession.correct++;hfSession.full++}save();
+    hfResult([good]);return;
+  }
+  // Free-form historical recall is self-graded item by item after attempting
+  // the complete year without hints. No unreliable keyword-based autocorrection.
+  hfPhase='grade';
+  app.innerHTML=mainNav()+`<h2>${esc(hfCurrent.date)} · Evalúa tu respuesta</h2><p class="muted">Tu respuesta: ${esc(hfRaw||'(sin respuesta)')}</p>
+  <p>Marca cada acontecimiento como recordado solo si has recordado el hito y su protagonista cuando corresponde.</p>
+  <form id="hfGradeForm">${hfCurrent.items.map((q,i)=>`<div class="panel">${hfTags(q)}<p class="answer">${esc(q.answer)}</p>${hfNote(q)}<div class="row hfGrade">
+    <label><input type="radio" name="grade${i}" value="1" required ${!hfRaw?'disabled':''}> ✓ Recordado</label><label><input type="radio" name="grade${i}" value="0" required ${!hfRaw?'checked':''}> ✕ No recordado</label></div></div>`).join('')}
+  <button class="primary" type="submit">Guardar evaluación</button></form>`;
+  document.getElementById('hfGradeForm').addEventListener('submit',e=>{
+    e.preventDefault();if(hfPhase!=='grade')return;
+    const form=new FormData(e.target);
+    if(hfCurrent.items.some((q,i)=>!form.has('grade'+i)))return;
+    const results=hfCurrent.items.map((q,i)=>form.get('grade'+i)==='1');
+    hfCurrent.items.forEach((q,i)=>updateQ(q,results[i],hfRaw));
+    hfSession.cards++;hfSession.answered+=results.length;hfSession.correct+=results.filter(Boolean).length;
+    if(results.every(Boolean))hfSession.full++;
+    save();hfResult(results);
+  });
+}
+function hfPersonMatch(raw,q){
+  // Exact aliases first. Fuzzy matching for small typos except when input is
+  // itself another known person's alias (e.g. Thomson vs Thompson).
+  const u=norm(raw);if(!u)return false;
+  const aliases=String(q.accept||'').split('|').map(norm).concat(norm(q.answer));
+  if(aliases.includes(u))return true;
+  if(hfRecords().some(x=>x.hf_type==='person'&&x.id!==q.id&&[x.answer,...String(x.accept||'').split('|')].map(norm).includes(u)))return false;
+  return aliases.some(a=>a.length>=6&&u.length>=5&&distance(u,a)<=1);
+}
+function hfNote(q){
+  return (q.hf_status==='review'?'<p class="wrong">⚠ Pendiente de validación: no estudiar como hecho confirmado.</p>':'')+(q.hf_notes?`<p class="muted small">${esc(q.hf_notes)}</p>`:'');
+}
+function hfMnemonicEditor(q){
+  const m=hfMnemonic(q),words=hfWords(q.hf_date);
+  return `<div class="section"><h3>MAJOR · ${m.state==='conserved'?'Conservada de tu tabla':m.state==='personal'?'Asociación personal':m.state==='changed'?'Rehacer por fecha actualizada':'Pendiente de crear'}</h3>
+  ${words?`<p class="muted small">Palabras de tu sistema: ${esc(words)}</p>`:''}
+  <label for="mn-${q.hf_id}">Tu asociación / imagen mental</label><textarea id="mn-${q.hf_id}" placeholder="Describe la escena que relaciona la fecha con la respuesta">${esc(m.text)}</textarea>
+  <button type="button" onclick="hfSaveMnemonic('${q.hf_id}')">Guardar asociación</button> <span class="muted small" id="mnmsg-${q.hf_id}"></span></div>`;
+}
+function hfSaveMnemonic(sid){
+  const q=hfRecords().find(x=>x.hf_id===sid);if(!q)return;
+  S.hfMnemonics=S.hfMnemonics||{};
+  S.hfMnemonics[sid]={date:q.hf_date,text:document.getElementById('mn-'+sid).value.trim(),saved_at:new Date().toISOString()};
+  save();document.getElementById('mnmsg-'+sid).textContent='Guardada en este dispositivo';
+}
+function hfResult(results){
+  hfPhase='result';
+  const n=results.filter(Boolean).length,total=results.length;
+  app.innerHTML=mainNav()+`<h2>${esc(hfCurrent.date)}</h2><p class="${n===total?'correct':n?'muted':'wrong'}"><b>${n===total?'✓ Correcto':n?'◐ Parcialmente correcto':'✕ Incorrecto'} · ${n}/${total}</b></p>
+  <p class="muted small">Tu respuesta: ${esc(hfRaw||'(sin respuesta)')}</p>
+  ${hfCurrent.items.map((q,i)=>`<div class="panel">${hfTags(q)}<p class="answer ${results[i]?'correct':'wrong'}">${results[i]?'✓':'✕'} ${esc(q.answer)}</p>${q.explanation?`<p>${esc(q.explanation)}</p>`:''}${hfNote(q)}${hfMnemonicEditor(q)}</div>`).join('')}
+  <p class="muted small">Sesión: ${hfSession.correct}/${hfSession.answered} registros acertados.</p>
+  <button id="nextButton" class="primary" onclick="hfNext()">Siguiente → (Enter)</button> <button onclick="hfFinish()">Terminar sesión</button>`;
+  document.getElementById('nextButton').focus();
+}
+function hfFinish(){
+  hfPhase='';if(hfSession&&!hfSession.ended_at){hfSession.ended_at=new Date().toISOString();S.sessions.push({...hfSession});save()}
+  app.innerHTML=mainNav()+`<h2>Sesión completada</h2><p class="answer">${hfSession?.correct||0}/${hfSession?.answered||0} registros correctos</p><p>${hfSession?.full||0}/${hfSession?.cards||0} tarjetas completamente correctas.</p><button class="primary" onclick="hfRenderConfig()">Nueva sesión</button> <button onclick="histMenu()">Historia de la Física</button>`;
+}
+function hfReference(){
+  hfPhase='';app.innerHTML=mainNav()+`<button onclick="histMenu()">← Historia de la Física</button><h2>Temario completo · 2026–27</h2><label>Buscar fecha, concepto, personaje<input id="hfSearch"></label><label>Tipo<select id="hfRefType"><option value="">Todos</option><option value="person">Personajes</option><option value="event">Hitos históricos</option><option value="star">★ Experimentos cruciales</option></select></label><p class="muted small" id="hfRefCount"></p><div id="hfRefs"></div><button onclick="hfLegacy()">Consultar material conceptual anterior (archivo)</button>`;
+  const draw=()=>{
+    const s=norm(document.getElementById('hfSearch').value),t=document.getElementById('hfRefType').value;
+    const rows=hfRecords().filter(q=>(!t||(t==='star'?q.hf_crucial:q.hf_type===t))&&norm(q.hf_date+' '+q.answer+' '+q.explanation).includes(s));
+    document.getElementById('hfRefCount').textContent=rows.length+' registros';
+    document.getElementById('hfRefs').innerHTML=hfGroup(rows).map(g=>`<details class="panel"><summary><b>${esc(g.date)}</b> — ${esc(g.items.map(q=>q.answer).join(' · '))}</summary>${g.items.map(q=>`<div class="section">${hfTags(q)}<p>${esc(q.answer)}</p>${hfNote(q)}${q.explanation?`<p>${esc(q.explanation)}</p>`:''}${hfMnemonicEditor(q)}</div>`).join('')}</details>`).join('');
+  };
+  document.getElementById('hfSearch').oninput=draw;document.getElementById('hfRefType').onchange=draw;draw();
+}
+function hfLegacy(){
+  const rows=D.historyPhysics.legacy.questions.filter(q=>q.id>=1592&&q.id<=1752);
+  // Old conceptual material kept only as reference, not in the training pool.
+  app.innerHTML=mainNav()+`<button onclick="hfReference()">← Temario completo</button><h2>Material conceptual anterior</h2><p class="wrong">Archivo 2025–26, no es el banco oficial. Para fechas utiliza exclusivamente el temario nuevo.</p>${rows.map(q=>`<details class="panel"><summary>${esc(q.question)}</summary><p>${esc(q.answer)}</p></details>`).join('')}`;
+}
+function hfStats(){
+  const rs=hfRecords(),m=metrics(true),pending=rs.filter(q=>!hfMnemonic(q).text);
+  const table=['person','event'].map(t=>{let arr=rs.filter(q=>q.hf_type===t),att=[...D.attempts,...S.attempts].filter(a=>arr.some(q=>q.id===Number(a.question_id)));return `<tr><td>${t==='person'?'Personajes':'Hitos'}</td><td>${arr.length}</td><td>${att.length}</td><td>${att.filter(a=>Number(a.correct)===1).length}</td><td>${arr.filter(q=>isDue(qState(q.id))).length}</td></tr>`}).join('');
+  app.innerHTML=mainNav()+`<button onclick="histMenu()">← Historia de la Física</button><h2>Estadísticas · Historia de la Física</h2>${statTiles(m)}<table><thead><tr><th>Tipo</th><th>Registros</th><th>Intentos</th><th>Aciertos</th><th>Repaso</th></tr></thead><tbody>${table}</tbody></table>
+  <p>Asociaciones MAJOR guardadas o conservadas: ${rs.length-pending.length}/${rs.length}. Pendientes: ${pending.length}.</p>
+  <div class="grid"><button onclick="hfOptions={...hfOptions,topic:'',priority:'',status:'all',crucial:false};hfConfigure('person','mnemonic')">Crear asociaciones · personajes</button><button onclick="hfOptions={...hfOptions,topic:'',priority:'',status:'all',crucial:false};hfConfigure('event','mnemonic')">Crear asociaciones · hitos</button></div>
+  <h3>FECHAS ACTUALIZADAS / TARJETAS REESTRUCTURADAS</h3>${D.historyPhysics.migration.changes.map(c=>`<p>${esc(c.answer)} · <span class="muted">${esc(c.old_date)} → </span>${esc(c.new_date)}</p>`).join('')}`;
+}
+
+async function init(){try{let r=await fetch('./data.json?version=2026-27-v1',{cache:'no-store'});if(!r.ok)throw Error('data.json HTTP '+r.status);D=await r.json();if(!Array.isArray(D.questions)||!Array.isArray(D.associations)||!D.historyPhysics)throw Error('Invalid bank structure');initialize();home();if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(console.warn)}catch(e){app.innerHTML=`<h1>LOAD ERROR</h1><p class="wrong">${esc(e.message)}</p>`}}init();
 </script></body></html>
