@@ -1,6 +1,6 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#030703"><link rel="manifest" href="manifest.webmanifest"><title>Trivia Trainer · 2.8</title><style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#030703"><link rel="manifest" href="manifest.webmanifest"><title>Trivia Trainer · 2.8.1</title><style>
 :root{color-scheme:dark;--bg:#030703;--card:#081408;--edge:#28512b;--accent:#aaffaa;--text:#eeffee;--muted:#85ab85;--err:#ff9696}*{box-sizing:border-box}body{background:var(--bg);color:var(--accent);margin:0;font:15px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}main{max-width:900px;margin:auto;padding:19px 15px 60px}h1{font-size:25px;color:var(--text);margin:0}h2{font-size:20px;color:var(--text);margin:14px 0}h3{font-size:14px;color:var(--muted);margin:20px 0 7px}p{margin:9px 0}button,input,select,textarea{font:inherit;color:var(--accent);background:#061006;border:1px solid var(--edge);border-radius:6px;padding:12px}button{cursor:pointer;min-height:45px;text-align:left}button:hover{border-color:var(--accent)}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}button.primary{border-color:var(--accent);font-weight:bold}button:disabled{opacity:.4;cursor:not-allowed}input,select,textarea{width:100%;min-width:0;color:var(--text)}textarea{min-height:80px}label{display:block;margin:10px 0 5px;color:var(--muted)}.muted{color:var(--muted)}.small{font-size:12px}.status{padding:10px 0;color:var(--muted)}.line{border-top:1px solid var(--edge);margin:15px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>*{min-width:0}.kpis{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.kpi{border:1px solid var(--edge);padding:10px;flex:1;min-width:130px}.kpi strong{display:block;font-size:21px;color:var(--text)}.panel{background:var(--card);border:1px solid var(--edge);padding:14px;border-radius:8px;margin:12px 0;overflow-wrap:anywhere}.question{font-size:22px;color:var(--text);line-height:1.5;margin:20px 0}.correct{color:#7bff9d}.wrong{color:var(--err)}.answer{color:var(--text);font-size:20px}.tag{font-size:12px;border:1px solid var(--edge);padding:3px 7px;border-radius:20px;color:var(--muted)}.progress{color:var(--muted);font-size:12px}.section{margin:15px 0}.section b{color:var(--text)}.section li{margin:5px 0}.links a{color:var(--accent);margin-right:18px}.filtergrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.scroll{max-height:480px;overflow:auto}.listrow{width:100%;display:flex;gap:10px;padding:9px;border-bottom:1px solid var(--edge);align-items:flex-start;background:transparent}.listrow span{flex:1}.detail{white-space:pre-wrap}.pill{display:inline-block;padding:2px 6px;background:var(--edge);border-radius:3px}.hide{display:none!important}table{border-collapse:collapse;width:100%;color:var(--text);font-size:13px}td,th{padding:7px;border-bottom:1px solid var(--edge);text-align:left;vertical-align:top}th{color:var(--accent)}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}@media(max-width:540px){.grid,.filtergrid{grid-template-columns:1fr}main{padding:14px 11px 44px}.question{font-size:19px}h1{font-size:21px}.kpi{min-width:110px}}
-.hfDate{font-size:clamp(34px,8vw,60px);text-align:center;margin:32px 0}.hfDot{display:inline-block;width:11px;height:11px;border:1px solid #aaffaa45;border-radius:50%;margin-right:5px}.hfTags{gap:6px}.hfGrade label{flex:1;min-width:120px;padding:8px;border:1px solid var(--edge);border-radius:4px}.hfGrade input{width:auto}.hfGrade label:has(input:checked){border-color:var(--accent);color:var(--text)}.hfGrade label:has(input:disabled){opacity:.5}#hfGradeForm .panel{margin:10px 0} </style></head><body><main id="app"><h1>TRIVIA TRAINER // 2.8</h1><p class="status">Loading terminal canon…</p></main><script>
+.hfDate{font-size:clamp(34px,8vw,60px);text-align:center;margin:32px 0}.hfDot{display:inline-block;width:11px;height:11px;border:1px solid #aaffaa45;border-radius:50%;margin-right:5px}.hfTags{gap:6px}.hfGrade label{flex:1;min-width:120px;padding:8px;border:1px solid var(--edge);border-radius:4px}.hfGrade input{width:auto}.hfGrade label:has(input:checked){border-color:var(--accent);color:var(--text)}.hfGrade label:has(input:disabled){opacity:.5}#hfGradeForm .panel{margin:10px 0} </style></head><body><main id="app"><h1>TRIVIA TRAINER // 2.8.1</h1><p class="status">Loading terminal canon…</p></main><script>
 'use strict';
 const app=document.getElementById('app'),HIST='Historia de la Física',STORE='trivia_web_v2';let D,S,mode='',pool=[],current=null,session=null,filter={},promptUsed=false,tries=0;
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -13,11 +13,11 @@ function initialize(){let old;try{old=JSON.parse(localStorage.getItem(STORE))}ca
 if(!S.seeded){for(const r of D.learning_state||[])S.q[r.question_id]={...r};for(const r of D.association_learning_state||[])S.a[r.association_id]={...r};S.seeded=true;save()};
 hfMigrate();D.questions=[...D.questions,...(S.customQuestions||[]).filter(q=>q.category!==HIST)];D.associations=[...D.associations,...(S.customAssociations||[])];
 }
-function mainNav(label='← Menu'){return `<div class="top"><button type="button" onclick="home()">${label}</button><span class="tag">TRIVIA TRAINER 2.8</span></div>`}
+function mainNav(label='← Menu'){return `<div class="top"><button type="button" onclick="home()">${label}</button><span class="tag">TRIVIA TRAINER 2.8.1</span></div>`}
 function isDue(s,type='q'){return !!(s&&(type==='q'?s.next_review:s.due_at)&&date(type==='q'?s.next_review:s.due_at)<=now())}
 function metrics(hist=false){const qs=D.questions.filter(hist?historic:regular),ids=new Set(qs.map(q=>q.id)),ls=qs.map(q=>qState(q.id)),attempts=[...D.attempts,...S.attempts].filter(a=>ids.has(Number(a.question_id)));return {total:qs.length,unseen:ls.filter(s=>!s||!Number(s.times_seen)).length,due:ls.filter(s=>isDue(s)).length,weak:ls.filter(s=>s&&Number(s.mastery)<60).length,att:attempts.length,correct:attempts.filter(a=>Number(a.correct)===1).length}}
 function statTiles(m){return `<div class="kpis"><div class="kpi"><span>Bank</span><strong>${m.total}</strong></div><div class="kpi"><span>Unseen</span><strong>${m.unseen}</strong></div><div class="kpi"><span>Due</span><strong>${m.due}</strong></div><div class="kpi"><span>Weak</span><strong>${m.weak}</strong></div></div><p class="muted">All-time ${m.correct}/${m.att} · ${m.att?Math.round(100*m.correct/m.att):0}% correct</p>`}
-function home(){hfPhase='';current=null;session=null;let m=metrics();app.innerHTML=`<h1>TRIVIA TRAINER // 2.8</h1><p class="muted">Terminal parity edition · offline-ready · progress on this device</p>${statTiles(m)}<div class="line"></div><div class="grid">
+function home(){hfPhase='';current=null;session=null;let m=metrics();app.innerHTML=`<h1>TRIVIA TRAINER // 2.8.1</h1><p class="muted">Terminal parity edition · offline-ready · progress on this device</p>${statTiles(m)}<div class="line"></div><div class="grid">
 <button onclick="start('quick')">1. Quick Play · Endless</button><button onclick="start('learn')">2. Learn New</button><button onclick="start('review')">3. Review Due</button><button onclick="start('weak')">4. Weak Areas</button><button onclick="chooseCategory()">5. Play by Category</button><button onclick="chooseAssociations()">6. Association Drill</button><button onclick="statistics()">7. Statistics</button><button onclick="addForm()">8. Add Question</button><button onclick="importScreen()">9. Import CSV</button><button onclick="histMenu()">10. Historia de la Física UCM</button><button class="primary" onclick="start('pasapalabra',{category:'Pasapalabra'})">11. Pasapalabra · Definiciones</button>
 </div><div class="line"></div><div class="row"><button onclick="exportProgress()">↓ Export Progress</button><button onclick="exportBank()">↓ Export Full Bank</button><button onclick="settings()">⚙ Settings / Backup</button></div><p class="small muted">Primary data: terminal database. Existing phone data is never cleared automatically. No cross-device sync: export/import backups manually.</p>`}
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
@@ -86,7 +86,8 @@ async function restore(){let f=document.getElementById('restoreFile').files[0];i
 // UCM Historia de la Física 2026–27. Only date-to-answer study directions.
 const HF_THEMES={'1':'Modelos de universo','2':'Modelos de materia','3':'Empirismo y método científico','4':'Mecánica clásica, determinismo y caos','5':'Calor, trabajo y entropía','6':'Electromagnetismo y luz','7':'Electrónica, física computacional e IA','8':'Relatividad y mecánica cuántica','H':'Contexto histórico'};
 const HF_STATUS={active:'Activo',optional:'Opcional',review:'Pendiente de validación'};
-let hfOptions={type:'person',topic:'',priority:'',status:'all',crucial:false,learning:'all',order:'priority'},hfQueue=[],hfCurrent=null,hfRaw='',hfPhase='',hfSession=null;
+const hfDefaults=(type='person')=>({type,topic:'',priority:'P1',status:'active',crucial:false,learning:'all',order:'priority'});
+let hfOptions=hfDefaults(),hfQueue=[],hfCurrent=null,hfRaw='',hfPhase='',hfSession=null;
 function hfMerge(a,b,id){
   if(!a)return {...b,question_id:id};
   if(!b)return {...a,question_id:id};
@@ -158,8 +159,9 @@ function hfGroups(o){
   const groups=hfGroup(hfFilter(o));
   if(o.order==='random')return shuffle(groups);
   const rank=g=>Math.min(...g.items.map(q=>Number(q.hf_priority.slice(1))));
-  // Random within each priority, but never move P2 before P1.
-  return shuffle(groups).sort((a,b)=>rank(a)-rank(b));
+  // Crucial experiments first within P1; shuffle inside each band.
+  const starRank=g=>g.items.some(q=>q.hf_priority==='P1'&&q.hf_crucial)?0:1;
+  return shuffle(groups).sort((a,b)=>rank(a)-rank(b)||starRank(a)-starRank(b));
 }
 function histMenu(){
   hfPhase='';const m=metrics(true),rs=hfRecords(),ev=rs.filter(q=>q.hf_type==='event'),people=rs.filter(q=>q.hf_type==='person');
@@ -167,7 +169,9 @@ function histMenu(){
   <div class="kpis"><div class="kpi"><span>Personajes</span><strong>${people.length}</strong></div><div class="kpi"><span>Hitos</span><strong>${ev.length}</strong></div><div class="kpi"><span>Años activos</span><strong>${hfGroup(ev.filter(q=>q.hf_status==='active')).length}</strong></div><div class="kpi"><span>★ Cruciales</span><strong>${ev.filter(q=>q.hf_crucial).length}</strong></div></div>
   <p class="muted small">${m.unseen} registros sin estudiar · ${m.due} para repasar · ${m.correct}/${m.att} aciertos individuales</p>
   <div class="grid"><button class="primary" onclick="hfConfigure('person')">A. Fechas vitales → físico</button><button class="primary" onclick="hfConfigure('event')">B. Año → hito histórico</button><button onclick="hfConfigure('person','due')">Repasar personajes pendientes</button><button onclick="hfConfigure('event','errors')">Repasar errores de hitos</button><button onclick="hfReference()">Consultar todo el temario</button><button onclick="majorMenu()">MAJOR · 00–99</button><button onclick="hfStats()">Estadísticas y asociaciones MAJOR</button></div>
-  <p class="muted small">Todo el temario incluye las entradas activas, opcionales y pendientes de validación. Los 15 experimentos cruciales llevan ★. No se formulan preguntas en sentido inverso.</p>`;
+  <div class="panel"><h3 style="margin-top:0">Prioridades · eje oficial del profesor</h3>
+  <p>P1 · Derecha y ★: <b>92 personajes · 27 hitos</b> (91 y 25 activos).<br>P2 · Izquierda: 2 personajes · 66 hitos.<br>P3 · Fechas secundarias y material anterior: 2 personajes · 82 hitos.</p>
+  <p class="muted small">Por defecto: P1 activo, con las estrellas primero en los hitos. Selecciona todas las prioridades y Todo el temario para estudiar también las entradas opcionales y pendientes de validación.</p></div>`;
 }
 const hfSelect=(id,items,value)=>`<select id="${id}" onchange="hfReadOptions()">${items.map(([v,t])=>`<option value="${esc(v)}" ${String(v)===String(value)?'selected':''}>${esc(t)}</option>`).join('')}</select>`;
 function hfConfigure(type,learning='all'){
@@ -180,10 +184,10 @@ function hfRenderConfig(){
   <div class="filtergrid">
     <label>Modalidad${hfSelect('hfType',[['person','Fechas vitales → físico'],['event','Año → hito histórico']],o.type)}</label>
     <label>Tema${hfSelect('hfTopic',[['','Todos los temas'],...Object.entries(HF_THEMES).map(([v,t])=>[v,(v==='H'?'':v+' · ')+t])],o.topic)}</label>
-    <label>Prioridad${hfSelect('hfPriority',[['','Todas (P1, P2, P3)'],['P1','P1 · Máxima'],['P2','P2 · Alta'],['P3','P3 · Complementaria']],o.priority)}</label>
+    <label>Prioridad${hfSelect('hfPriority',[['','Todas (P1, P2, P3)'],['P1','P1 · Imprescindibles (derecha / ★)'],['P2','P2 · Complementarios (izquierda)'],['P3','P3 · Secundarios o del curso anterior']],o.priority)}</label>
     <label>Temario${hfSelect('hfStatus',[['all','Todo el temario'],['active','Solo activos'],['optional','Solo opcionales'],['review','Pendientes de validación']],o.status)}</label>
     <label>Aprendizaje${hfSelect('hfLearning',[['all','Todos los registros'],['new','Solo nuevos'],['due','Repaso pendiente'],['errors','Errores previos'],['mnemonic','Sin asociación MAJOR']],o.learning)}</label>
-    <label>Orden${hfSelect('hfOrder',[['priority','P1 → P2 → P3'],['random','Aleatorio']],o.order)}</label>
+    <label>Orden${hfSelect('hfOrder',[['priority','★ → P1 → P2 → P3'],['random','Aleatorio']],o.order)}</label>
   </div>
   <label class="row"><input id="hfCrucial" type="checkbox" style="width:auto" onchange="hfReadOptions()" ${o.crucial?'checked':''} ${o.type==='person'?'disabled':''}> ★ Solo experimentos cruciales</label>
   <p id="hfCount" class="muted"></p><button id="hfLaunch" class="primary" onclick="hfStart()">Empezar →</button>
@@ -197,7 +201,7 @@ function hfReadOptions(){
   if(hfOptions.type==='person')hfOptions.crucial=false;
   if(oldType!==hfOptions.type)hfRenderConfig();else hfCount();
 }
-function hfResetFilters(){hfOptions={type:hfOptions.type,topic:'',priority:'',status:'all',crucial:false,learning:'all',order:'priority'};hfRenderConfig()}
+function hfResetFilters(){hfOptions=hfDefaults(hfOptions.type);hfRenderConfig()}
 function hfCount(){
   const rows=hfFilter(hfOptions),groups=hfGroup(rows);
   document.getElementById('hfCount').textContent=groups.length+' tarjetas · '+rows.length+' registros ('+rows.filter(q=>q.hf_status==='active').length+' activos, '+rows.filter(q=>q.hf_status==='optional').length+' opcionales, '+rows.filter(q=>q.hf_status==='review').length+' pendientes de validación)';
@@ -276,12 +280,20 @@ function hfSaveMnemonic(sid){
   S.hfMnemonics[sid]={date:q.hf_date,text:document.getElementById('mn-'+sid).value.trim(),saved_at:new Date().toISOString()};
   save();document.getElementById('mnmsg-'+sid).textContent='Guardada en este dispositivo';
 }
+function hfSupplement(){
+  if(hfCurrent.type!=='event')return '';
+  const selected=new Set(hfCurrent.items.map(q=>q.hf_id));
+  const other=hfRecords().filter(q=>q.hf_type==='event'&&q.hf_date===hfCurrent.date&&!selected.has(q.hf_id)).sort((a,b)=>a.hf_priority.localeCompare(b.hf_priority));
+  if(!other.length)return '';
+  return `<details class="panel"><summary>Otros hitos de este año (no puntúan) · ${other.length}</summary><p class="muted small">Fuera de la selección de esta sesión. Las etiquetas indican su prioridad, tema y estado.</p>${other.map(q=>`<div class="section">${hfTags(q)}<p>${esc(q.answer)}</p>${hfNote(q)}${hfMnemonicEditor(q)}</div>`).join('')}</details>`;
+}
 function hfResult(results){
   hfPhase='result';
   const n=results.filter(Boolean).length,total=results.length;
   app.innerHTML=mainNav()+`<h2>${esc(hfCurrent.date)}</h2><p class="${n===total?'correct':n?'muted':'wrong'}"><b>${n===total?'✓ Correcto':n?'◐ Parcialmente correcto':'✕ Incorrecto'} · ${n}/${total}</b></p>
   <p class="muted small">Tu respuesta: ${esc(hfRaw||'(sin respuesta)')}</p>
   ${hfCurrent.items.map((q,i)=>`<div class="panel">${hfTags(q)}<p class="answer ${results[i]?'correct':'wrong'}">${results[i]?'✓':'✕'} ${esc(q.answer)}</p>${q.explanation?`<p>${esc(q.explanation)}</p>`:''}${hfNote(q)}${hfMnemonicEditor(q)}</div>`).join('')}
+  ${hfSupplement()}
   <p class="muted small">Sesión: ${hfSession.correct}/${hfSession.answered} registros acertados.</p>
   <button id="nextButton" class="primary" onclick="hfNext()">Siguiente → (Enter)</button> <button onclick="hfFinish()">Terminar sesión</button>`;
   document.getElementById('nextButton').focus();
@@ -291,14 +303,14 @@ function hfFinish(){
   app.innerHTML=mainNav()+`<h2>Sesión completada</h2><p class="answer">${hfSession?.correct||0}/${hfSession?.answered||0} registros correctos</p><p>${hfSession?.full||0}/${hfSession?.cards||0} tarjetas completamente correctas.</p><button class="primary" onclick="hfRenderConfig()">Nueva sesión</button> <button onclick="histMenu()">Historia de la Física</button>`;
 }
 function hfReference(){
-  hfPhase='';app.innerHTML=mainNav()+`<button onclick="histMenu()">← Historia de la Física</button><h2>Temario completo · 2026–27</h2><label>Buscar fecha, concepto, personaje<input id="hfSearch"></label><label>Tipo<select id="hfRefType"><option value="">Todos</option><option value="person">Personajes</option><option value="event">Hitos históricos</option><option value="star">★ Experimentos cruciales</option></select></label><p class="muted small" id="hfRefCount"></p><div id="hfRefs"></div><button onclick="hfLegacy()">Consultar material conceptual anterior (archivo)</button>`;
+  hfPhase='';app.innerHTML=mainNav()+`<button onclick="histMenu()">← Historia de la Física</button><h2>Temario completo · 2026–27</h2><label>Buscar fecha, concepto, personaje<input id="hfSearch"></label><div class="filtergrid"><label>Tipo<select id="hfRefType"><option value="">Todos</option><option value="person">Personajes</option><option value="event">Hitos históricos</option><option value="star">★ Experimentos cruciales</option></select></label><label>Prioridad<select id="hfRefPriority"><option value="">Todas</option><option value="P1">P1 · Imprescindibles</option><option value="P2">P2 · Complementarios</option><option value="P3">P3 · Secundarios</option></select></label></div><p class="muted small" id="hfRefCount"></p><div id="hfRefs"></div><button onclick="hfLegacy()">Consultar material conceptual anterior (archivo)</button>`;
   const draw=()=>{
-    const s=norm(document.getElementById('hfSearch').value),t=document.getElementById('hfRefType').value;
-    const rows=hfRecords().filter(q=>(!t||(t==='star'?q.hf_crucial:q.hf_type===t))&&norm(q.hf_date+' '+q.answer+' '+q.explanation).includes(s));
+    const s=norm(document.getElementById('hfSearch').value),t=document.getElementById('hfRefType').value,p=document.getElementById('hfRefPriority').value;
+    const rows=hfRecords().filter(q=>(!p||q.hf_priority===p)&&(!t||(t==='star'?q.hf_crucial:q.hf_type===t))&&norm(q.hf_date+' '+q.answer+' '+q.explanation).includes(s));
     document.getElementById('hfRefCount').textContent=rows.length+' registros';
     document.getElementById('hfRefs').innerHTML=hfGroup(rows).map(g=>`<details class="panel"><summary><b>${esc(g.date)}</b> — ${esc(g.items.map(q=>q.answer).join(' · '))}</summary>${g.items.map(q=>`<div class="section">${hfTags(q)}<p>${esc(q.answer)}</p>${hfNote(q)}${q.explanation?`<p>${esc(q.explanation)}</p>`:''}${hfMnemonicEditor(q)}</div>`).join('')}</details>`).join('');
   };
-  document.getElementById('hfSearch').oninput=draw;document.getElementById('hfRefType').onchange=draw;draw();
+  document.getElementById('hfSearch').oninput=draw;document.getElementById('hfRefType').onchange=draw;document.getElementById('hfRefPriority').onchange=draw;draw();
 }
 function hfLegacy(){
   const rows=D.historyPhysics.legacy.questions.filter(q=>q.id>=1592&&q.id<=1752);
@@ -314,5 +326,5 @@ function hfStats(){
   <h3>FECHAS ACTUALIZADAS / TARJETAS REESTRUCTURADAS</h3>${D.historyPhysics.migration.changes.map(c=>`<p>${esc(c.answer)} · <span class="muted">${esc(c.old_date)} → </span>${esc(c.new_date)}</p>`).join('')}`;
 }
 
-async function init(){try{let r=await fetch('./data.json?version=2026-27-v1',{cache:'no-store'});if(!r.ok)throw Error('data.json HTTP '+r.status);D=await r.json();if(!Array.isArray(D.questions)||!Array.isArray(D.associations)||!D.historyPhysics)throw Error('Invalid bank structure');initialize();home();if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(console.warn)}catch(e){app.innerHTML=`<h1>LOAD ERROR</h1><p class="wrong">${esc(e.message)}</p>`}}init();
+async function init(){try{let r=await fetch('./data.json?version=2026-27-prioridades-v281',{cache:'no-store'});if(!r.ok)throw Error('data.json HTTP '+r.status);D=await r.json();if(!Array.isArray(D.questions)||!Array.isArray(D.associations)||!D.historyPhysics)throw Error('Invalid bank structure');initialize();home();if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(console.warn)}catch(e){app.innerHTML=`<h1>LOAD ERROR</h1><p class="wrong">${esc(e.message)}</p>`}}init();
 </script></body></html>

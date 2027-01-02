@@ -1,6 +1,6 @@
-const CACHE='trivia-v2-historia-2026-27-v28';
+const CACHE='trivia-v2-historia-2026-27-v281';
 const ROOT=new URL('./',self.location.href);
-const DATA=new URL('data.json?version=2026-27-v1',ROOT).href;
+const DATA=new URL('data.json?version=2026-27-prioridades-v281',ROOT).href;
 const INDEX=new URL('index.html',ROOT).href;
 const SHELL=[ROOT.href,INDEX,new URL('manifest.webmanifest',ROOT).href,DATA];
 self.addEventListener('install',e=>e.waitUntil((async()=>{

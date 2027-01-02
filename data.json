@@ -35207,7 +35207,7 @@
       "hf_topics": [
         "2"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -35563,7 +35563,7 @@
       "hf_topics": [
         "H"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P1",
       "hf_status": "optional",
       "hf_crucial": false,
       "hf_notes": "",
@@ -35598,7 +35598,7 @@
       "hf_topics": [
         "1"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -35703,7 +35703,7 @@
       "hf_topics": [
         "3"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -36383,7 +36383,7 @@
       "hf_topics": [
         "4"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -36416,7 +36416,7 @@
       "hf_topics": [
         "6"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -36484,7 +36484,7 @@
       "hf_topics": [
         "3"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -36589,7 +36589,7 @@
       "hf_topics": [
         "5"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -36729,7 +36729,7 @@
       "hf_topics": [
         "5"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -36904,7 +36904,7 @@
       "hf_topics": [
         "6"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -36937,7 +36937,7 @@
       "hf_topics": [
         "2"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -37005,7 +37005,7 @@
       "hf_topics": [
         "6"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -37038,7 +37038,7 @@
       "hf_topics": [
         "2"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -37212,7 +37212,7 @@
       "hf_topics": [
         "5"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -37388,7 +37388,7 @@
       "hf_topics": [
         "8"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -37564,7 +37564,7 @@
       "hf_topics": [
         "2"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -37704,7 +37704,7 @@
       "hf_topics": [
         "8"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -37737,7 +37737,7 @@
       "hf_topics": [
         "2"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -37911,7 +37911,7 @@
       "hf_topics": [
         "8"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -38123,7 +38123,7 @@
         "6",
         "8"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -38226,7 +38226,7 @@
       "hf_topics": [
         "7"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -38366,7 +38366,7 @@
       "hf_topics": [
         "1"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P2",
       "hf_status": "optional",
       "hf_crucial": false,
       "hf_notes": "",
@@ -38399,7 +38399,7 @@
       "hf_topics": [
         "1"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P2",
       "hf_status": "optional",
       "hf_crucial": false,
       "hf_notes": "",
@@ -38465,7 +38465,7 @@
       "hf_topics": [
         "1"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P2",
       "hf_status": "optional",
       "hf_crucial": false,
       "hf_notes": "",
@@ -38498,7 +38498,7 @@
       "hf_topics": [
         "1"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P2",
       "hf_status": "optional",
       "hf_crucial": false,
       "hf_notes": "",
@@ -38531,7 +38531,7 @@
       "hf_topics": [
         "H"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P2",
       "hf_status": "optional",
       "hf_crucial": false,
       "hf_notes": "",
@@ -38597,7 +38597,7 @@
       "hf_topics": [
         "1"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P2",
       "hf_status": "optional",
       "hf_crucial": false,
       "hf_notes": "",
@@ -38696,7 +38696,7 @@
       "hf_topics": [
         "H"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P2",
       "hf_status": "optional",
       "hf_crucial": false,
       "hf_notes": "",
@@ -38729,7 +38729,7 @@
       "hf_topics": [
         "H"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P2",
       "hf_status": "optional",
       "hf_crucial": false,
       "hf_notes": "",
@@ -38764,7 +38764,7 @@
       "hf_topics": [
         "H"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P2",
       "hf_status": "optional",
       "hf_crucial": false,
       "hf_notes": "",
@@ -38799,7 +38799,7 @@
       "hf_topics": [
         "H"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P2",
       "hf_status": "optional",
       "hf_crucial": false,
       "hf_notes": "",
@@ -38834,7 +38834,7 @@
       "hf_topics": [
         "H"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P2",
       "hf_status": "optional",
       "hf_crucial": false,
       "hf_notes": "",
@@ -38904,7 +38904,7 @@
       "hf_topics": [
         "1"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -39008,7 +39008,7 @@
         "1",
         "3"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -39043,7 +39043,7 @@
       "hf_topics": [
         "4"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -39076,7 +39076,7 @@
       "hf_topics": [
         "1"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -39112,7 +39112,7 @@
         "1",
         "3"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "El eje fecha las observaciones en 1609, aunque algunos descubrimientos concretos (satélites de Júpiter) se observaron en 1610; conservar el rótulo del curso. B6 habla de la construcción del telescopio (1609); eje de las observaciones. Coincidencia parcial; no identificar todos los descubrimientos con 1609.",
@@ -39178,7 +39178,7 @@
       "hf_topics": [
         "1"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -39213,7 +39213,7 @@
       "hf_topics": [
         "3"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -39314,7 +39314,7 @@
       "hf_topics": [
         "1"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -39385,7 +39385,7 @@
         "3",
         "4"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -39421,7 +39421,7 @@
         "1",
         "4"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -39556,7 +39556,7 @@
         "3",
         "5"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -39691,7 +39691,7 @@
         "3",
         "4"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -39994,7 +39994,7 @@
       "hf_topics": [
         "H"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P2",
       "hf_status": "optional",
       "hf_crucial": false,
       "hf_notes": "",
@@ -40061,7 +40061,7 @@
         "1",
         "4"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -40130,7 +40130,7 @@
       "hf_topics": [
         "4"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -40232,7 +40232,7 @@
         "1",
         "4"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -40333,7 +40333,7 @@
       "hf_topics": [
         "2"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -40432,7 +40432,7 @@
       "hf_topics": [
         "2"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -40466,7 +40466,7 @@
         "1",
         "4"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -40598,7 +40598,7 @@
       "hf_topics": [
         "5"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -40631,7 +40631,7 @@
       "hf_topics": [
         "5"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -40697,7 +40697,7 @@
       "hf_topics": [
         "6"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -40896,7 +40896,7 @@
       "hf_topics": [
         "5"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Año antiguo dentro del intervalo 1845–1849 actual; no es una contradicción.",
@@ -40929,7 +40929,7 @@
       "hf_topics": [
         "5"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía. B42 dice 1852; eje fija 1848 para la escala absoluta, no confundir con otros trabajos de Kelvin.",
@@ -40962,7 +40962,7 @@
       "hf_topics": [
         "6"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -40995,7 +40995,7 @@
       "hf_topics": [
         "5"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -41061,7 +41061,7 @@
       "hf_topics": [
         "8"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -41194,7 +41194,7 @@
       "hf_topics": [
         "6"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "B47 atribuye 1862 a Weber; eje identifica a Foucault (Weber y Kohlrausch: 1856).",
@@ -41227,7 +41227,7 @@
       "hf_topics": [
         "5"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -41261,7 +41261,7 @@
         "6",
         "8"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -41294,7 +41294,7 @@
       "hf_topics": [
         "2"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -41360,7 +41360,7 @@
       "hf_topics": [
         "6"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía. B49 dice 1888; eje 1887. Mantener fecha del curso y registrar diferencia de datación (experimentos/publicaciones).",
@@ -41461,7 +41461,7 @@
       "hf_topics": [
         "4"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Año antiguo dentro de 1887–1890 actual; no es una contradicción.",
@@ -41529,7 +41529,7 @@
         "2",
         "3"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "A61 mezcla radiactividad de Becquerel (1896) y Curie (polonio/radio 1898); separados.",
@@ -41564,7 +41564,7 @@
       "hf_topics": [
         "2"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -41598,7 +41598,7 @@
         "2",
         "3"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "A61 agrupa a los Curie bajo 1896: eje actual fecha polonio y radio en 1898.",
@@ -41666,7 +41666,7 @@
       "hf_topics": [
         "8"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -41766,7 +41766,7 @@
         "6",
         "8"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -41834,7 +41834,7 @@
       "hf_topics": [
         "7"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -42002,7 +42002,7 @@
       "hf_topics": [
         "2"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -42035,7 +42035,7 @@
       "hf_topics": [
         "H"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P2",
       "hf_status": "optional",
       "hf_crucial": false,
       "hf_notes": "",
@@ -42069,7 +42069,7 @@
         "1",
         "8"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -42137,7 +42137,7 @@
       "hf_topics": [
         "1"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -42242,7 +42242,7 @@
         "6",
         "8"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -42276,7 +42276,7 @@
         "2",
         "8"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -42309,7 +42309,7 @@
       "hf_topics": [
         "8"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -42376,7 +42376,7 @@
         "2",
         "8"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "Tema inferido de la aportación; el color original corresponde a la biografía.",
@@ -42442,7 +42442,7 @@
       "hf_topics": [
         "8"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -42575,7 +42575,7 @@
       "hf_topics": [
         "1"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -42646,7 +42646,7 @@
         "2",
         "3"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "B24 coincide con el neutrón; el positrón se separa como s146, nuevo en comparación con lista antigua.",
@@ -42715,7 +42715,7 @@
         "2",
         "3"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -42781,7 +42781,7 @@
       "hf_topics": [
         "8"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -42847,7 +42847,7 @@
       "hf_topics": [
         "H"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P2",
       "hf_status": "optional",
       "hf_crucial": false,
       "hf_notes": "",
@@ -42946,7 +42946,7 @@
       "hf_topics": [
         "H"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P2",
       "hf_status": "optional",
       "hf_crucial": false,
       "hf_notes": "Solo contexto histórico, no detalles técnicos.",
@@ -42979,7 +42979,7 @@
       "hf_topics": [
         "7"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -43012,7 +43012,7 @@
       "hf_topics": [
         "7"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -43047,7 +43047,7 @@
       "hf_topics": [
         "1"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "A77 omite a Herman; eje incluye Gamow, Alpher y Herman.",
@@ -43151,7 +43151,7 @@
       "hf_topics": [
         "7"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -43251,7 +43251,7 @@
         "4",
         "7"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -43317,7 +43317,7 @@
       "hf_topics": [
         "2"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -43352,7 +43352,7 @@
       "hf_topics": [
         "8"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -43453,7 +43453,7 @@
       "hf_topics": [
         "7"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "El PDF resume la ley de Moore como duplicación cada dos años; el enunciado original de 1965 y su revisión posterior no son idénticos.",
@@ -43521,7 +43521,7 @@
       "hf_topics": [
         "1"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "A83 dice 1967, alude a agujeros negros sin identificar exactamente el teorema; no son necesariamente el mismo resultado. Usar 1970 para el teorema conjunto. A83 fecha 1967 y dice solo «a.n.» (agujeros negros); eje fecha 1970 el teorema conjunto de singularidades. Coincidencia temática, no exacta.",
@@ -43590,7 +43590,7 @@
       "hf_topics": [
         "1"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -43658,7 +43658,7 @@
       "hf_topics": [
         "H"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P2",
       "hf_status": "optional",
       "hf_crucial": false,
       "hf_notes": "",
@@ -43826,7 +43826,7 @@
       "hf_topics": [
         "3"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -43897,7 +43897,7 @@
       "hf_topics": [
         "3"
       ],
-      "hf_priority": "P1",
+      "hf_priority": "P2",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "2012 según eje; no equivale al comienzo de toma de datos. Confirmar qué hito de DUNE se quiere evaluar.",
@@ -44076,7 +44076,7 @@
       "hf_topics": [
         "3"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -44109,7 +44109,7 @@
       "hf_topics": [
         "7"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -44142,7 +44142,7 @@
       "hf_topics": [
         "8"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P1",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "",
@@ -44175,7 +44175,7 @@
       "hf_topics": [
         "1"
       ],
-      "hf_priority": "P2",
+      "hf_priority": "P3",
       "hf_status": "active",
       "hf_crucial": false,
       "hf_notes": "A90 pone EHT 2022 sin distinguir imagen: eje separa M87* 2019 y Sagitario A* 2022.",
@@ -44210,7 +44210,7 @@
       "hf_topics": [
         "3"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P1",
       "hf_status": "review",
       "hf_crucial": false,
       "hf_notes": "Afirmación de 2026 no verificada en esta comparación documental; excluir hasta confirmar con profesor o fuente oficial.",
@@ -44243,7 +44243,7 @@
       "hf_topics": [
         "7"
       ],
-      "hf_priority": "P3",
+      "hf_priority": "P1",
       "hf_status": "review",
       "hf_crucial": false,
       "hf_notes": "Afirmación de 2026 no verificada; resolver un caso con IA no equivale a demostrar existencia y regularidad generales. Excluir hasta confirmar.",
@@ -63560,9 +63560,9 @@
         "C": "Eje temporal de la historia de la física (2).pdf (2026–27)"
       },
       "priority_definition": {
-        "P1": "crucial o coincidencia sustancial entre cursos; personajes también presentes antes",
-        "P2": "hito independiente nuevo o coincidencia ambigua; personaje nuevo",
-        "P3": "fecha secundaria nueva, solo antigua, contexto o intervalo"
+        "P1": "Marcador propio a la derecha: círculo relleno o estrella (experimento crucial); estrellas primero en hitos. Prioridad documental, no altera status.",
+        "P2": "Marcador propio a la izquierda: círculo hueco, complementario.",
+        "P3": "Sin marcador propio en el eje actual: fecha secundaria dentro de un rótulo o solo curso anterior; conservar."
       },
       "legend": {
         "1": "#2D3CC1",
@@ -63709,7 +63709,7 @@
           "topics": [
             "2"
           ],
-          "priority": "P1",
+          "priority": "P2",
           "status": "active",
           "current_source": "C7",
           "old_source": "A7",
@@ -63905,7 +63905,7 @@
           "topics": [
             "H"
           ],
-          "priority": "P3",
+          "priority": "P1",
           "status": "optional",
           "current_source": "C17",
           "old_source": null,
@@ -63923,7 +63923,7 @@
           "topics": [
             "1"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C18",
           "old_source": null,
@@ -63981,7 +63981,7 @@
           "topics": [
             "3"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C21",
           "old_source": null,
@@ -64359,7 +64359,7 @@
           "topics": [
             "4"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C40",
           "old_source": null,
@@ -64377,7 +64377,7 @@
           "topics": [
             "6"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C41",
           "old_source": null,
@@ -64414,7 +64414,7 @@
           "topics": [
             "3"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C43",
           "old_source": null,
@@ -64472,7 +64472,7 @@
           "topics": [
             "5"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C46",
           "old_source": null,
@@ -64553,7 +64553,7 @@
           "topics": [
             "5"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C50",
           "old_source": null,
@@ -64649,7 +64649,7 @@
           "topics": [
             "6"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C55",
           "old_source": null,
@@ -64667,7 +64667,7 @@
           "topics": [
             "2"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C56",
           "old_source": null,
@@ -64704,7 +64704,7 @@
           "topics": [
             "6"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C58",
           "old_source": null,
@@ -64722,7 +64722,7 @@
           "topics": [
             "2"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C59",
           "old_source": null,
@@ -64817,7 +64817,7 @@
           "topics": [
             "5"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C64",
           "old_source": null,
@@ -64917,7 +64917,7 @@
           "topics": [
             "8"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C69",
           "old_source": null,
@@ -65015,7 +65015,7 @@
           "topics": [
             "2"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C74",
           "old_source": null,
@@ -65092,7 +65092,7 @@
           "topics": [
             "8"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C78",
           "old_source": null,
@@ -65110,7 +65110,7 @@
           "topics": [
             "2"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C79",
           "old_source": null,
@@ -65208,7 +65208,7 @@
           "topics": [
             "8"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C83",
           "old_source": null,
@@ -65326,7 +65326,7 @@
             "6",
             "8"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C88",
           "old_source": null,
@@ -65382,7 +65382,7 @@
           "topics": [
             "7"
           ],
-          "priority": "P2",
+          "priority": "P1",
           "status": "active",
           "current_source": "C91",
           "old_source": null,
@@ -65472,7 +65472,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P3"
+          "priority": "P2"
         },
         {
           "id": "e96",
@@ -65495,7 +65495,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P3"
+          "priority": "P2"
         },
         {
           "id": "e97",
@@ -65541,7 +65541,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P3"
+          "priority": "P2"
         },
         {
           "id": "e99",
@@ -65564,7 +65564,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P3"
+          "priority": "P2"
         },
         {
           "id": "e100",
@@ -65587,7 +65587,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P3"
+          "priority": "P2"
         },
         {
           "id": "s100a",
@@ -65631,7 +65631,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P3"
+          "priority": "P2"
         },
         {
           "id": "s100b",
@@ -65696,7 +65696,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P3"
+          "priority": "P2"
         },
         {
           "id": "e103",
@@ -65719,7 +65719,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P3"
+          "priority": "P2"
         },
         {
           "id": "e104",
@@ -65742,7 +65742,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P3"
+          "priority": "P2"
         },
         {
           "id": "e105",
@@ -65765,7 +65765,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P3"
+          "priority": "P2"
         },
         {
           "id": "e106",
@@ -65788,7 +65788,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P3"
+          "priority": "P2"
         },
         {
           "id": "s105",
@@ -65837,7 +65837,7 @@
             "1"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "s106",
@@ -65915,7 +65915,7 @@
             "3"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "b03",
@@ -65940,7 +65940,7 @@
             "4"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "b04",
@@ -65965,7 +65965,7 @@
             "1"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "e109",
@@ -65995,7 +65995,7 @@
             "1"
           ],
           "source_match": "partial",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e110",
@@ -66043,7 +66043,7 @@
             "1"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "b02",
@@ -66068,7 +66068,7 @@
             "3"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "o1627",
@@ -66141,7 +66141,7 @@
             "1"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "e111",
@@ -66192,7 +66192,7 @@
             "4"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "s111b",
@@ -66218,7 +66218,7 @@
             "1"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "b07",
@@ -66311,7 +66311,7 @@
             "5"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "b11",
@@ -66411,7 +66411,7 @@
             "4"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "b12",
@@ -66612,7 +66612,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P3"
+          "priority": "P2"
         },
         {
           "id": "b18",
@@ -66659,7 +66659,7 @@
             "1"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "b15",
@@ -66706,7 +66706,7 @@
             "4"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "b19",
@@ -66776,7 +66776,7 @@
             "1"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "b20",
@@ -66846,7 +66846,7 @@
             "2"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "b26",
@@ -66913,7 +66913,7 @@
             "2"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "e121",
@@ -66943,7 +66943,7 @@
             "4"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "b30",
@@ -67034,7 +67034,7 @@
             "5"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "b34",
@@ -67059,7 +67059,7 @@
             "5"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "b31",
@@ -67105,7 +67105,7 @@
             "6"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "b35",
@@ -67236,7 +67236,7 @@
             "5"
           ],
           "source_match": "partial",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "b39",
@@ -67261,7 +67261,7 @@
             "5"
           ],
           "source_match": "discrepancy",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "e123",
@@ -67288,7 +67288,7 @@
             "6"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e124",
@@ -67317,7 +67317,7 @@
             "5"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e125",
@@ -67365,7 +67365,7 @@
             "8"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "e126",
@@ -67459,7 +67459,7 @@
             "6"
           ],
           "source_match": "discrepancy",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "b38",
@@ -67484,7 +67484,7 @@
             "5"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "e128",
@@ -67516,7 +67516,7 @@
             "8"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e129",
@@ -67543,7 +67543,7 @@
             "2"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "o1871",
@@ -67591,7 +67591,7 @@
             "6"
           ],
           "source_match": "discrepancy",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "e130",
@@ -67666,7 +67666,7 @@
             "4"
           ],
           "source_match": "partial",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "e131",
@@ -67718,7 +67718,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "discrepancy",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "b44",
@@ -67743,7 +67743,7 @@
             "2"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "s132",
@@ -67768,7 +67768,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "discrepancy",
-          "priority": "P2"
+          "priority": "P3"
         },
         {
           "id": "e133",
@@ -67821,7 +67821,7 @@
             "8"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "o1904",
@@ -67904,7 +67904,7 @@
             "8"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "o1905",
@@ -67954,7 +67954,7 @@
             "7"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "b46",
@@ -68069,7 +68069,7 @@
             "2"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e139",
@@ -68092,7 +68092,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P3"
+          "priority": "P2"
         },
         {
           "id": "e140",
@@ -68122,7 +68122,7 @@
             "8"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "o1916",
@@ -68172,7 +68172,7 @@
             "1"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e142",
@@ -68250,7 +68250,7 @@
             "8"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "b51",
@@ -68278,7 +68278,7 @@
             "8"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "b54",
@@ -68303,7 +68303,7 @@
             "8"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "b48",
@@ -68350,7 +68350,7 @@
             "8"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "b55",
@@ -68398,7 +68398,7 @@
             "8"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e144",
@@ -68493,7 +68493,7 @@
             "1"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "b53",
@@ -68543,7 +68543,7 @@
             "2"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e147",
@@ -68588,7 +68588,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P2"
+          "priority": "P3"
         },
         {
           "id": "e148",
@@ -68638,7 +68638,7 @@
             "8"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e150",
@@ -68684,7 +68684,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P3"
+          "priority": "P2"
         },
         {
           "id": "s150",
@@ -68749,7 +68749,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P3"
+          "priority": "P2"
         },
         {
           "id": "e153",
@@ -68776,7 +68776,7 @@
             "7"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e154",
@@ -68805,7 +68805,7 @@
             "7"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e155",
@@ -68830,7 +68830,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e156",
@@ -68909,7 +68909,7 @@
             "7"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e159",
@@ -68985,7 +68985,7 @@
             "4"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e162",
@@ -69037,7 +69037,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e164",
@@ -69064,7 +69064,7 @@
             "8"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e165",
@@ -69139,7 +69139,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P2"
+          "priority": "P1"
         },
         {
           "id": "e168",
@@ -69191,7 +69191,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "discrepancy",
-          "priority": "P2"
+          "priority": "P1"
         },
         {
           "id": "b57",
@@ -69239,7 +69239,7 @@
             "1"
           ],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e171",
@@ -69285,7 +69285,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P3"
+          "priority": "P2"
         },
         {
           "id": "e173",
@@ -69404,7 +69404,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e178",
@@ -69456,7 +69456,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "shared",
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "e180",
@@ -69583,7 +69583,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P2"
+          "priority": "P1"
         },
         {
           "id": "e184",
@@ -69606,7 +69606,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P2"
+          "priority": "P1"
         },
         {
           "id": "e185",
@@ -69629,7 +69629,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P2"
+          "priority": "P1"
         },
         {
           "id": "s181",
@@ -69652,7 +69652,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "discrepancy",
-          "priority": "P2"
+          "priority": "P3"
         },
         {
           "id": "e186",
@@ -69675,7 +69675,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P3"
+          "priority": "P1"
         },
         {
           "id": "e187",
@@ -69698,7 +69698,7 @@
           "old_B": [],
           "old_topics": [],
           "source_match": "current_only",
-          "priority": "P3"
+          "priority": "P1"
         }
       ],
       "year_cards": [
@@ -69724,7 +69724,7 @@
           "topics": [
             "1"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1572",
@@ -69749,7 +69749,7 @@
             "1",
             "3"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1604",
@@ -69761,7 +69761,7 @@
           "topics": [
             "4"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1609",
@@ -69775,7 +69775,7 @@
             "1",
             "3"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1610",
@@ -69799,7 +69799,7 @@
           "topics": [
             "1"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1620",
@@ -69811,7 +69811,7 @@
           "topics": [
             "3"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1632",
@@ -69823,7 +69823,7 @@
           "topics": [
             "1"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1633",
@@ -69848,7 +69848,7 @@
             "3",
             "4"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1638",
@@ -69861,7 +69861,7 @@
             "1",
             "4"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1643",
@@ -69912,7 +69912,7 @@
             "3",
             "5"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1675",
@@ -69963,7 +69963,7 @@
             "3",
             "4"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1704",
@@ -70072,7 +70072,7 @@
             "1",
             "4"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1785",
@@ -70097,7 +70097,7 @@
           "topics": [
             "4"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1789",
@@ -70136,7 +70136,7 @@
             "1",
             "4"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1800",
@@ -70175,7 +70175,7 @@
             "2",
             "6"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1811",
@@ -70187,7 +70187,7 @@
           "topics": [
             "2"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1814",
@@ -70200,7 +70200,7 @@
             "1",
             "4"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1818",
@@ -70236,7 +70236,7 @@
           "topics": [
             "5"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1824",
@@ -70248,7 +70248,7 @@
           "topics": [
             "5"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1827",
@@ -70272,7 +70272,7 @@
           "topics": [
             "6"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1834",
@@ -70323,7 +70323,7 @@
           "topics": [
             "5"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1848",
@@ -70335,7 +70335,7 @@
           "topics": [
             "5"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1849",
@@ -70347,7 +70347,7 @@
           "topics": [
             "6"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1850",
@@ -70359,7 +70359,7 @@
           "topics": [
             "5"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1851",
@@ -70383,7 +70383,7 @@
           "topics": [
             "8"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1856",
@@ -70432,7 +70432,7 @@
           "topics": [
             "6"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1865",
@@ -70447,7 +70447,7 @@
             "6",
             "8"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1869",
@@ -70459,7 +70459,7 @@
           "topics": [
             "2"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1887",
@@ -70485,7 +70485,7 @@
           "topics": [
             "4"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1895",
@@ -70511,7 +70511,7 @@
             "2",
             "3"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1897",
@@ -70523,7 +70523,7 @@
           "topics": [
             "2"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1898",
@@ -70536,7 +70536,7 @@
             "2",
             "3"
           ],
-          "priority": "P2"
+          "priority": "P3"
         },
         {
           "id": "year-1900",
@@ -70560,7 +70560,7 @@
           "topics": [
             "8"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1905",
@@ -70586,7 +70586,7 @@
           "topics": [
             "7"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1908",
@@ -70626,7 +70626,7 @@
             "2",
             "8"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1915",
@@ -70639,7 +70639,7 @@
             "1",
             "8"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1917",
@@ -70651,7 +70651,7 @@
           "topics": [
             "1"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1919",
@@ -70676,7 +70676,7 @@
             "6",
             "8"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1924",
@@ -70689,7 +70689,7 @@
             "2",
             "8"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1925",
@@ -70701,7 +70701,7 @@
           "topics": [
             "8"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1926",
@@ -70715,7 +70715,7 @@
             "2",
             "8"
           ],
-          "priority": "P1"
+          "priority": "P3"
         },
         {
           "id": "year-1927",
@@ -70731,7 +70731,7 @@
             "1",
             "8"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1928",
@@ -70756,7 +70756,7 @@
           "topics": [
             "1"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1931",
@@ -70784,7 +70784,7 @@
             "2",
             "3"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1934",
@@ -70808,7 +70808,7 @@
           "topics": [
             "8"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1938",
@@ -70844,7 +70844,7 @@
           "topics": [
             "7"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1947",
@@ -70856,7 +70856,7 @@
           "topics": [
             "7"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1948",
@@ -70868,7 +70868,7 @@
           "topics": [
             "1"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1950",
@@ -70904,7 +70904,7 @@
           "topics": [
             "7"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1961",
@@ -70941,7 +70941,7 @@
             "4",
             "7"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1964",
@@ -70998,7 +70998,7 @@
           "topics": [
             "1"
           ],
-          "priority": "P2"
+          "priority": "P1"
         },
         {
           "id": "year-1972",
@@ -71022,7 +71022,7 @@
           "topics": [
             "1"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-1982",
@@ -71095,7 +71095,7 @@
           "topics": [
             "3"
           ],
-          "priority": "P1"
+          "priority": "P2"
         },
         {
           "id": "year-2012",
@@ -71173,7 +71173,7 @@
           "topics": [
             "3"
           ],
-          "priority": "P2"
+          "priority": "P1"
         },
         {
           "id": "year-2022",
@@ -71189,7 +71189,7 @@
             "7",
             "8"
           ],
-          "priority": "P2"
+          "priority": "P1"
         }
       ],
       "raw_current": [
